@@ -3,14 +3,11 @@ package com.aliyun.datahub.client.model;
 import com.fasterxml.jackson.annotation.JsonValue;
 
 public enum ConnectorShardState {
-    CREATED("CONTEXT_PLANNED"),
+    HANG("CONTEXT_HANG"),
+    PLANNED("CONTEXT_PLANNED"),
     EXECUTING("CONTEXT_EXECUTING"),
-
-    @Deprecated
-    HANGE("CONTEXT_HANG"),
-
-    STOPPED("CONTEXT_PAUSED"),
-
+    @Deprecated PAUSED("CONTEXT_PAUSED"),
+    STOPPED("CONTEXT_STOPPED"),
     FINISHED("CONTEXT_FINISHED");
 
     ConnectorShardState(String value) {

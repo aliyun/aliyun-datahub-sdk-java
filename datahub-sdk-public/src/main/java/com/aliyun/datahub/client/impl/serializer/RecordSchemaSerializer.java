@@ -7,6 +7,7 @@ import com.fasterxml.jackson.core.JsonGenerator;
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.JsonSerializer;
 import com.fasterxml.jackson.databind.SerializerProvider;
+import org.apache.commons.lang3.StringUtils;
 
 import java.io.IOException;
 import java.io.StringWriter;
@@ -27,11 +28,14 @@ public class RecordSchemaSerializer extends JsonSerializer<RecordSchema> {
             tempGenerator.writeStartObject();
 
             tempGenerator.writeStringField("name", field.getName());
-            tempGenerator.writeStringField("type", field.getType().name());
+            tempGenerator.writeStringField("type", field.getTypeInfo().getTypeName());
             if (!field.isAllowNull()) {
                 tempGenerator.writeBooleanField("notnull", !field.isAllowNull());
             }
 
+            if (StringUtils.isNotBlank(field.getComment())) {
+                tempGenerator.writeStringField("comment", field.getComment());
+            }
             tempGenerator.writeEndObject();
         }
         tempGenerator.writeEndArray();

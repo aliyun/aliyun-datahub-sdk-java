@@ -1,6 +1,18 @@
 package com.aliyun.datahub.client.model;
 
 public class SinkFcConfig extends SinkConfig {
+    public enum InvokeType {
+        /**
+         * Invoke function with sync
+         */
+        SYNC,
+
+        /**
+         * Invoke function with async
+         */
+        ASYNC
+    }
+
     /**
      * The endpoint of the function compute service
      */
@@ -30,6 +42,11 @@ public class SinkFcConfig extends SinkConfig {
      * If user AK mode, you should input accessKey.
      */
     private String accessKey;
+
+    /**
+     * Invoke function type.
+     */
+    private InvokeType invokeType;
 
     public String getEndpoint() {
         return endpoint;
@@ -77,5 +94,14 @@ public class SinkFcConfig extends SinkConfig {
 
     public void setAccessKey(String accessKey) {
         this.accessKey = accessKey;
+    }
+
+    public InvokeType getInvokeType() {
+        return invokeType;
+    }
+
+    public SinkFcConfig setInvokeType(InvokeType invokeType) {
+        this.invokeType = invokeType;
+        return this;
     }
 }

@@ -1,8 +1,9 @@
 package com.aliyun.datahub.client.impl.serializer;
 
 import com.aliyun.datahub.client.model.Field;
-import com.aliyun.datahub.client.model.FieldType;
 import com.aliyun.datahub.client.model.RecordSchema;
+import com.aliyun.datahub.client.model.TypeInfo;
+import com.aliyun.datahub.client.model.TypeInfoParser;
 import com.aliyun.datahub.client.util.JsonUtils;
 import com.fasterxml.jackson.core.JsonParser;
 import com.fasterxml.jackson.core.JsonProcessingException;
@@ -38,14 +39,18 @@ public class RecordSchemaDeserializer extends JsonDeserializer<RecordSchema> {
             JsonNode fnode = fieldNode.get("name");
             String name = fnode.asText();
             fnode = fieldNode.get("type");
-            FieldType type = FieldType.valueOf(fnode.asText().toUpperCase());
+            TypeInfo typeInfo = TypeInfoParser.parse(fnode.asText());
             boolean isAllowNull = true;
             fnode = fieldNode.get("notnull");
             if (fnode != null) {
                 isAllowNull = !fnode.asBoolean();
             }
-
-            schema.addField(new Field(name, type, isAllowNull));
+            String comment = "";
+            fnode = fieldNode.get("comment");
+            if (fnode != null) {
+                comment = fnode.asText();
+            }
+            schema.addField(new Field(name, typeInfo, isAllowNull, comment));
         }
         return schema;
     }

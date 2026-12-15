@@ -26,7 +26,47 @@ public enum FieldType {
     STRING,
 
     /**
+     * Json type
+     */
+    JSON,
+
+    /**
      * Decimal type
      */
-    DECIMAL;
+    DECIMAL,
+
+    /**
+     * 4-byte signed integer
+     */
+    INTEGER,
+
+    /**
+     * Float type
+     */
+    FLOAT,
+
+    /**
+     * 1-byte signed integer
+     */
+    TINYINT,
+
+    /**
+     * 2-byte signed integer
+     */
+    SMALLINT,
+
+    /**
+     * Array type
+     */
+    ARRAY,
+
+    /**
+     * Map type
+     */
+    MAP,
+
+    /**
+     * Struct type
+     */
+    STRUCT;
 }

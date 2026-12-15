@@ -1,10 +1,6 @@
 package com.aliyun.datahub.client.model;
 
-import com.aliyun.datahub.client.impl.serializer.SinkConfigSerializer;
-import com.fasterxml.jackson.databind.annotation.JsonSerialize;
-
-@JsonSerialize(using = SinkConfigSerializer.class)
-public abstract class SinkConfig {
+public abstract class SinkConfig extends ConnectorConfig {
     public enum AuthMode {
         /**
          * AK mode: you should input accessId and accessKey

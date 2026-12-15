@@ -23,6 +23,7 @@ public class ResetSubscriptionOffsetRequestSerializer extends JsonSerializer<Res
                 jsonGenerator.writeObjectFieldStart(entry.getKey());
                 jsonGenerator.writeNumberField("Timestamp", entry.getValue().getTimestamp());
                 jsonGenerator.writeNumberField("Sequence", entry.getValue().getSequence());
+                jsonGenerator.writeNumberField("BatchIndex", entry.getValue().getBatchIndex());
                 jsonGenerator.writeEndObject();
             }
             jsonGenerator.writeEndObject();

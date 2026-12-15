@@ -21,7 +21,7 @@ public class AliyunAuthSigner implements AuthSigner {
                 .setMethod(request.method().toUpperCase())
                 .setUrlPath(request.url().encodedPath())
                 .setHeaders(request.headers().toMultimap())
-                .setQueryStrings(request.url().encodedQuery());
+                .setQueryStrings(request.url().query());
         return Authorization.getAkAuthorization(authRequest);
     }
 }

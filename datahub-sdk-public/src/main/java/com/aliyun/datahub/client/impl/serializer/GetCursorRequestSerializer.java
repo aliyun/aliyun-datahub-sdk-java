@@ -25,6 +25,10 @@ public class GetCursorRequestSerializer extends JsonSerializer<GetCursorRequest>
             }
         }
 
+        if (getCursorRequest.isDetail()) {
+            jsonGenerator.writeBooleanField("Detail", getCursorRequest.isDetail());
+        }
+
         jsonGenerator.writeEndObject();
     }
 }

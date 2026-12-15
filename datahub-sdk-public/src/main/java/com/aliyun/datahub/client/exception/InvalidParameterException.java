@@ -8,4 +8,8 @@ public class InvalidParameterException extends DatahubClientException {
     public InvalidParameterException(DatahubClientException ex) {
         super(ex);
     }
+
+    public InvalidParameterException(String message, Throwable cause) {
+        super(message, cause);
+    }
 }

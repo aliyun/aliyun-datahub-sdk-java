@@ -16,6 +16,8 @@ public class SinkOtsConfig extends SinkConfig {
      */
     private String table;
 
+    private WriteMode writeMode = WriteMode.PUT;
+
     /**
      * Authentication mode when visiting oss service
      */
@@ -77,5 +79,17 @@ public class SinkOtsConfig extends SinkConfig {
 
     public void setAccessKey(String accessKey) {
         this.accessKey = accessKey;
+    }
+
+    public WriteMode getWriteMode() {
+        return writeMode;
+    }
+
+    public void setWriteMode(WriteMode writeMode) {
+        this.writeMode = writeMode;
+    }
+
+    public static enum WriteMode {
+        PUT, UPDATE,
     }
 }

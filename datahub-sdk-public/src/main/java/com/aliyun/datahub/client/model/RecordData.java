@@ -8,4 +8,7 @@ import com.fasterxml.jackson.databind.annotation.JsonSerialize;
 @JsonSerialize(using = RecordDataSerializer.class)
 @JsonDeserialize(using = RecordDataDeserializer.class)
 public abstract class RecordData {
+    public int getDataSize() {
+        return 0;
+    }
 }

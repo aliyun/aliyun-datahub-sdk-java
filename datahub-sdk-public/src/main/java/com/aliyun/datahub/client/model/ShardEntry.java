@@ -29,7 +29,7 @@ public class ShardEntry {
     @JsonProperty("RightShardId")
     private String rightShardId;
 
-    @JsonProperty("Address")
+    @JsonProperty("Worker")
     private String address;
 
     public String getShardId() {

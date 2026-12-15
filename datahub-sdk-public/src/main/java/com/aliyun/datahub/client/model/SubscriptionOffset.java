@@ -9,6 +9,8 @@ public class SubscriptionOffset {
     private long timestamp;
     @JsonProperty("Sequence")
     private long sequence;
+    @JsonProperty("BatchIndex")
+    private int batchIndex;
 
     @JsonProperty("Version")
     private long versionId;
@@ -31,6 +33,14 @@ public class SubscriptionOffset {
 
     public void setSequence(long sequence) {
         this.sequence = sequence;
+    }
+
+    public int getBatchIndex() {
+        return batchIndex;
+    }
+
+    public void setBatchIndex(int batchIndex) {
+        this.batchIndex = batchIndex;
     }
 
     public long getVersionId() {

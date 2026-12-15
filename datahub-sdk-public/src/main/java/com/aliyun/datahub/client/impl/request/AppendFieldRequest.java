@@ -1,14 +1,17 @@
 package com.aliyun.datahub.client.impl.request;
 
+import com.aliyun.datahub.client.impl.serializer.AppendFieldRequestSerializer;
+import com.aliyun.datahub.client.model.Field;
 import com.aliyun.datahub.client.model.FieldType;
-import com.fasterxml.jackson.annotation.JsonProperty;
+import com.fasterxml.jackson.databind.annotation.JsonSerialize;
 
+import java.util.List;
+
+@JsonSerialize(using = AppendFieldRequestSerializer.class)
 public class AppendFieldRequest extends BaseRequest {
-    @JsonProperty("FieldName")
     private String fieldName;
-
-    @JsonProperty("FieldType")
     private FieldType fieldType;
+    private List<Field> fields;
 
     public AppendFieldRequest() {
         setAction("AppendField");
@@ -29,6 +32,15 @@ public class AppendFieldRequest extends BaseRequest {
 
     public AppendFieldRequest setFieldType(FieldType fieldType) {
         this.fieldType = fieldType;
+        return this;
+    }
+
+    public List<Field> getFields() {
+        return fields;
+    }
+
+    public AppendFieldRequest setFields(List<Field> fields) {
+        this.fields = fields;
         return this;
     }
 }

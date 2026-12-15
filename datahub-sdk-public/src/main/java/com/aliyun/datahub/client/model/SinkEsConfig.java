@@ -33,6 +33,11 @@ public class SinkEsConfig extends SinkConfig {
      */
     private List<String> typeFields;
 
+    /**
+     * Router fields to synchronize data
+     */
+    private List<String> routerFields;
+
     private boolean proxyMode = true;
 
     public String getIndex() {
@@ -81,6 +86,14 @@ public class SinkEsConfig extends SinkConfig {
 
     public void setTypeFields(List<String> typeFields) {
         this.typeFields = typeFields;
+    }
+
+    public List<String> getRouterFields() {
+        return routerFields;
+    }
+
+    public void setRouterFields(List<String> routerFields) {
+        this.routerFields = routerFields;
     }
 
     public boolean isProxyMode() {

@@ -21,7 +21,7 @@ public class SinkMysqlConfig extends SinkConfig {
     /**
      * The port of the database.
      */
-    private int port;
+    private int port = 3306;
 
     /**
      * Database name used to synchronize data.

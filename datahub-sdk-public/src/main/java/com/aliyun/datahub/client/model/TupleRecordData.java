@@ -3,12 +3,16 @@ package com.aliyun.datahub.client.model;
 import com.aliyun.datahub.client.exception.DatahubClientException;
 import com.aliyun.datahub.client.exception.InvalidParameterException;
 import com.aliyun.datahub.client.exception.MalformedRecordException;
-import com.aliyun.datahub.client.util.ValueCheckUtils;
+import com.aliyun.datahub.client.util.FormatUtils;
 
 import java.math.BigDecimal;
+import java.util.Arrays;
+import java.util.BitSet;
 import java.util.List;
+import java.util.Map;
 
 public class TupleRecordData extends RecordData {
+    private BitSet notNullFields;
     /**
      * Record schema of the TUPLE topic.
      */
@@ -27,55 +31,46 @@ public class TupleRecordData extends RecordData {
     private void initData(RecordSchema schema) {
         this.recordSchema = schema;
         this.values = new Object[recordSchema.getFields().size()];
+        notNullFields = new BitSet(recordSchema.getFields().size());
     }
 
     public void setField(String name, Object value) {
-        if (!recordSchema.containsField(name)) {
-            throw new InvalidParameterException("Filed not exist");
-        }
-
-        Field field = recordSchema.getField(name);
-        if (!isFieldValid(field, value)) {
-            throw new InvalidParameterException("Value is not consistent with schema, field type:" + field.getType());
-        }
-        int index = recordSchema.getFields().indexOf(field);
-        values[index] = value;
+        int index = recordSchema.getFieldIndex(name);
+        setField(index, value);
     }
 
     public void setField(int index, Object value) {
         if (index >= recordSchema.getFields().size()) {
-            throw new InvalidParameterException("Filed index out of range");
+            throw new InvalidParameterException("Field index out of range");
         }
 
         Field field = recordSchema.getFields().get(index);
         if (!isFieldValid(field, value)) {
-            throw new InvalidParameterException("Value is not consistent with schema");
+            throw new InvalidParameterException("Field [" + index + "] value is not consistent with schema, field type:" + field.getType() + ", value type: " + value.getClass().getName());
         }
         values[index] = value;
+        notNullFields.set(index);
     }
 
     public Object getField(String name) {
-        Field field = recordSchema.getField(name);
-        int index = recordSchema.getFields().indexOf(field);
-        if (index < values.length) {
-            return values[index];
-        }
-
-        return null;
+        int index = recordSchema.getFieldIndex(name);
+        return getField(index);
     }
 
-    public Object getField(int idx) {
-        Field field = recordSchema.getField(idx);
-        int index = recordSchema.getFields().indexOf(field);
+    public Object getField(int index) {
         if (index < values.length) {
             return values[index];
         }
-
         return null;
     }
 
     public RecordSchema getRecordSchema() {
         return recordSchema;
+    }
+
+    @Override
+    public String toString() {
+        return  Arrays.toString(values);
     }
 
     private boolean isFieldValid(Field field, Object value) {
@@ -86,33 +81,76 @@ public class TupleRecordData extends RecordData {
             throw new InvalidParameterException("field: " + field.getName() + " not allow null");
         }
 
-        switch (field.getType()) {
-            case STRING:
-                return ValueCheckUtils.checkString(value);
-            case BIGINT:
-                return ValueCheckUtils.checkBigint(value);
-            case DOUBLE:
-                return ValueCheckUtils.checkDouble(value);
-            case BOOLEAN:
-                return ValueCheckUtils.checkBoolean(value);
-            case TIMESTAMP:
-                return ValueCheckUtils.checkTimestamp(value);
-            case DECIMAL:
-                return ValueCheckUtils.checkDecimal(value);
-            default:
-                return false;
+        return FormatUtils.checkValue(field.getTypeInfo(), value);
+    }
+
+    @Override
+    public int getDataSize() {
+        int dataSize = 0;
+        for (int index = 0; index < recordSchema.getFields().size(); ++index) {
+            Field field = recordSchema.getField(index);
+            Object value = values[index];
+            dataSize += calculateDataSize(field.getTypeInfo(), value);
         }
+        return dataSize;
+    }
+
+    private int calculateDataSize(TypeInfo typeInfo, Object value) {
+        if (value == null) {
+            return 0;
+        }
+
+        int res = 0;
+        switch (typeInfo.getType()) {
+            case STRING:
+            case JSON:
+                res = ((String) value).length();
+                break;
+            case DECIMAL:
+                res = value.toString().length();
+                break;
+            case ARRAY: {
+                ArrayTypeInfo arrayTypeInfo = (ArrayTypeInfo) typeInfo;
+                List array = (List) value;
+                for (Object item : array) {
+                    res += calculateDataSize(arrayTypeInfo.getElementType(), item);
+                }
+                break;
+            }
+            case MAP: {
+                MapTypeInfo mapTypeInfo = (MapTypeInfo) typeInfo;
+                Map<String, Object> map = (Map<String, Object>) value;
+                for (Map.Entry<String, Object> entry : map.entrySet()) {
+                    res += entry.getKey().length();
+                    res += calculateDataSize(mapTypeInfo.getValueType(), entry.getValue());
+                }
+                break;
+            }
+            case STRUCT: {
+                StructData data = (StructData) value;
+                for (int idx = 0; idx < data.getTypeInfo().getFieldTypes().size(); ++idx) {
+                    res += calculateDataSize(data.getTypeInfo().getFieldTypes().get(idx), data.getValue(idx));
+                }
+                break;
+            }
+            default:
+                res = 8; // 64bit
+                break;
+        }
+        return res;
     }
 
     // ************* internal use *************
     private int internalIndex = 0;
     private String[] internalAuxValues;
+
     public TupleRecordData(int valueSize) {
         internalAuxValues = new String[valueSize];
     }
 
     public void internalAddValue(String value) {
-        internalAuxValues[internalIndex++] = value;
+        internalAuxValues[internalIndex] = value;
+        ++internalIndex;
     }
 
     public void internalConvertAuxValues(RecordSchema schema) throws DatahubClientException {
@@ -131,6 +169,7 @@ public class TupleRecordData extends RecordData {
             }
 
             try {
+                notNullFields.set(i);
                 switch (field.getType()) {
                     case BOOLEAN: {
                         if (!"true".equalsIgnoreCase(obj) && !"false".equalsIgnoreCase(obj)) {
@@ -143,6 +182,7 @@ public class TupleRecordData extends RecordData {
                         values[i] = Double.parseDouble(obj);
                         break;
                     case STRING:
+                    case JSON:
                         values[i] = obj;
                         break;
                     case BIGINT:
@@ -152,6 +192,18 @@ public class TupleRecordData extends RecordData {
                     case DECIMAL:
                         values[i] = new BigDecimal(obj);
                         break;
+                    case TINYINT:
+                        values[i] = Byte.parseByte(obj);
+                        break;
+                    case SMALLINT:
+                        values[i] = Short.parseShort(obj);
+                        break;
+                    case INTEGER:
+                        values[i] = Integer.parseInt(obj);
+                        break;
+                    case FLOAT:
+                        values[i] = Float.parseFloat(obj);
+                        break;
                 }
             } catch (NumberFormatException e) {
                 throw new MalformedRecordException("Invalid type cast. type: " + field.getType().name() + ", value:" + obj);
@@ -159,5 +211,16 @@ public class TupleRecordData extends RecordData {
         }
 
     }
+
+    public void checkIfNotNullFieldSet() {
+        BitSet tmp = (BitSet) notNullFields.clone();
+        tmp.and(recordSchema.getNotNullFields());
+        tmp.xor(recordSchema.getNotNullFields());
+        int index = tmp.nextSetBit(0);
+        if (index != -1) {
+            throw new InvalidParameterException("Field " + recordSchema.getField(index).getName() + " is not allow null");
+        }
+    }
+
     // ************* internal use *************
 }

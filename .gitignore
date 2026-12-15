@@ -1,0 +1,7 @@
+*.iml
+.DS_Store
+.idea
+.vscode
+target/
+config.properties
+Main.java

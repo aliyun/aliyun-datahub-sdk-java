@@ -71,7 +71,7 @@ public abstract class JsonUtils {
         }
 
         try {
-            return MAPPER.readValue(json, genericType);
+            return (T) MAPPER.readValue(json, genericType);
         } catch (IOException e) {
             LOGGER.warn("fromJson fail. json:{}, error:{}", json, e.getMessage());
         }

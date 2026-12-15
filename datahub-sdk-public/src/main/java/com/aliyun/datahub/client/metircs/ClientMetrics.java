@@ -1,119 +1,131 @@
 package com.aliyun.datahub.client.metircs;
 
-import com.codahale.metrics.Meter;
-import com.codahale.metrics.MetricRegistry;
-import com.codahale.metrics.Slf4jReporter;
-import com.codahale.metrics.Timer;
+import com.codahale.metrics.*;
+import com.codahale.metrics.json.MetricsModule;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import org.slf4j.LoggerFactory;
 
-import java.util.Map;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
 import java.util.concurrent.TimeUnit;
 
 public abstract class ClientMetrics {
-    private static MetricProxy metricProxy = new MetricProxy();
+    private static final MetricProxy proxy = new MetricProxy();
 
-    /**
-     * Start metrics
-     */
+    public static void registerMetrics(List<String> types) {
+        proxy.registerMetrics(types);
+    }
+
     public static void startMetrics() {
-        startMetrics(true);
+        List<String> types = new ArrayList<>();
+        for (MetricType type : MetricType.class.getEnumConstants()) {
+            types.add(type.getName());
+        }
+        registerMetrics(types);
+        proxy.start(true, 60);
     }
 
-    /**
-     * Start metrics
-     * @param enableLog Whether print metric information into logs.
-     */
-    public static void startMetrics(boolean enableLog) {
-        metricProxy.start(enableLog);
+    public static String getJsonResult() {
+        return proxy.getJsonResult();
     }
 
-    public static Meter getMeter(MetricType type) {
-        return metricProxy.getMeter(type);
+    public static void stopMetrics() {
+        proxy.stop();
     }
 
-    public static Timer getTimer(MetricType type) {
-        return metricProxy.getTimer(type);
+    public static MetricProxy getMetricProxy() {
+        return proxy;
     }
 
-    private static class MetricProxy {
-        private MetricRegistry metricRegistry;
+    public static String genMetricKey(String project, String topic) {
+        return genMetricKey(project, topic, null);
+    }
+
+    public static String genMetricKey(String project, String topic, String subId) {
+        StringBuilder sb = new StringBuilder(project);
+        sb.append(".").append(topic);
+        if (subId != null) {
+            sb.append(".").append(subId);
+        }
+        return sb.toString();
+    }
+
+    public static class MetricProxy {
+        private final Set<String> typeSet = new HashSet<>();
+        private final MetricRegistry metrics = new MetricRegistry();
         private Slf4jReporter slf4jReporter;
+        private ObjectMapper mapper;
 
-        public synchronized void start(boolean enableLog) {
-            this.metricRegistry = new MetricRegistry();
-            if (enableLog) {
-                this.slf4jReporter = Slf4jReporter.forRegistry(metricRegistry)
-                        .outputTo(LoggerFactory.getLogger("com.aliyun.datahub.client.metrics"))
-                        .prefixedWith("Metric")
-                        .convertDurationsTo(TimeUnit.MICROSECONDS)
-                        .convertRatesTo(TimeUnit.SECONDS)
-                        .withLoggingLevel(Slf4jReporter.LoggingLevel.INFO)
-                        .build();
-                this.slf4jReporter.start(1, TimeUnit.MINUTES);
+        public void start(boolean enableLogReporter, int intervalSeconds) {
+            mapper = new ObjectMapper().registerModule(new MetricsModule(
+                    TimeUnit.SECONDS, TimeUnit.MICROSECONDS, false));
+            if (enableLogReporter) {
+                this.slf4jReporter = Slf4jReporter.forRegistry(metrics)
+                .outputTo(LoggerFactory.getLogger("com.aliyun.datahub.client.metrics"))
+                .prefixedWith("Metric")
+                .convertDurationsTo(TimeUnit.MICROSECONDS)
+                .convertRatesTo(TimeUnit.SECONDS)
+                .withLoggingLevel(Slf4jReporter.LoggingLevel.INFO)
+                .build();
+                this.slf4jReporter.start(intervalSeconds, TimeUnit.SECONDS);
             }
         }
 
         public void stop() {
             if (slf4jReporter != null) {
-                this.slf4jReporter.stop();
+                slf4jReporter.stop();
             }
         }
 
-        public Meter getMeter(MetricType type) {
-            if (metricRegistry == null) {
+        public String getJsonResult() {
+            try {
+                return mapper.writeValueAsString(metrics);
+            } catch (Exception e) {
                 return null;
             }
-
-            String metricName = MetricRegistry.name(ClientMetrics.class, type.name(), "meter");
-            Meter meter = findMeter(metricName);
-            if (meter == null) {
-                synchronized (ClientMetrics.class) {
-                    meter = findMeter(metricName);
-                    if (meter == null) {
-                        meter = metricRegistry.meter(metricName);
-                    }
-                }
-            }
-            return meter;
         }
 
-        public Timer getTimer(MetricType type) {
-            if (metricRegistry == null) {
+        public Meter getMeter(String type, String key) {
+            if (!typeSet.contains(type)) {
                 return null;
             }
+            String name = key + "." + type;
+            return metrics.meter(name);
+        }
 
-            String metricName = MetricRegistry.name(ClientMetrics.class, type.name(), "timer");
-            Timer timer = findTimer(metricName);
-            if (timer == null) {
-                synchronized (ClientMetrics.class) {
-                    timer = findTimer(metricName);
-                    if (timer == null) {
-                        timer = metricRegistry.timer(metricName);
-                    }
-                }
+        public Timer getTimer(String type, String key) {
+            if (!typeSet.contains(type)) {
+                return null;
             }
-            return timer;
+            String name = key + "." + type;
+            return metrics.timer(name);
         }
 
-        private Timer findTimer(String timerName) {
-            Map<String, Timer> timerMap = metricRegistry.getTimers();
-            return timerMap == null ? null : timerMap.get(timerName);
+        public Timer.Context getTimerContext(String type, String key) {
+            Timer timer = getTimer(type, key);
+            return timer != null ? timer.time() : null;
         }
 
-        private Meter findMeter(String meterName) {
-            Map<String, Meter> meterMap = metricRegistry.getMeters();
-            return meterMap == null ? null : meterMap.get(meterName);
+        public Counter getCounter(String type, String key) {
+            if (!typeSet.contains(type)) {
+                return null;
+            }
+            String name = key + "." + type;
+            return metrics.counter(name);
         }
-    }
 
-    public enum MetricType {
-        PUT_QPS,
-        PUT_RPS,
-        PUT_TPS,
-        PUT_LATENCY,
-        GET_QPS,
-        GET_RPS,
-        GET_TPS,
-        GET_LATENCY,
+        public Histogram getHistogram(String type, String key) {
+            if (!typeSet.contains(type)) {
+                return null;
+            }
+            String name = key + "." + type;
+            return metrics.histogram(name);
+        }
+
+        public void registerMetrics(List<String> types) {
+            typeSet.addAll(types);
+        }
     }
 }

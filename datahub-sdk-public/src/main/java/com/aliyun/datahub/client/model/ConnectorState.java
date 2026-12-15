@@ -4,7 +4,8 @@ import com.fasterxml.jackson.annotation.JsonValue;
 
 public enum ConnectorState {
     @Deprecated CREATED("CONNECTOR_CREATED"),
-    STOPPED("CONNECTOR_PAUSED"),
+    @Deprecated PAUSED("CONNECTOR_PAUSED"),
+    STOPPED("CONNECTOR_STOPPED"),
     RUNNING("CONNECTOR_RUNNING");
 
     ConnectorState(String value) {
