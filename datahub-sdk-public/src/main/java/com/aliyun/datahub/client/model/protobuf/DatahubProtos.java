@@ -118,12 +118,12 @@ public final class DatahubProtos {
     }
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return internal_static_StringPair_descriptor;
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_StringPair_descriptor;
     }
 
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return internal_static_StringPair_fieldAccessorTable
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_StringPair_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               com.aliyun.datahub.client.model.protobuf.DatahubProtos.StringPair.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.StringPair.Builder.class);
     }
@@ -363,12 +363,12 @@ public final class DatahubProtos {
         com.aliyun.datahub.client.model.protobuf.DatahubProtos.StringPairOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return internal_static_StringPair_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_StringPair_descriptor;
       }
 
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return internal_static_StringPair_fieldAccessorTable
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_StringPair_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 com.aliyun.datahub.client.model.protobuf.DatahubProtos.StringPair.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.StringPair.Builder.class);
       }
@@ -406,11 +406,11 @@ public final class DatahubProtos {
 
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return internal_static_StringPair_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_StringPair_descriptor;
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.StringPair getDefaultInstanceForType() {
-        return getDefaultInstance();
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.StringPair.getDefaultInstance();
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.StringPair build() {
@@ -448,7 +448,7 @@ public final class DatahubProtos {
       }
 
       public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.StringPair other) {
-        if (other == getDefaultInstance()) return this;
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.StringPair.getDefaultInstance()) return this;
         if (other.hasKey()) {
           bitField0_ |= 0x00000001;
           key_ = other.key_;
@@ -741,12 +741,12 @@ public final class DatahubProtos {
     }
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return internal_static_FieldData_descriptor;
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_FieldData_descriptor;
     }
 
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return internal_static_FieldData_fieldAccessorTable
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_FieldData_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               com.aliyun.datahub.client.model.protobuf.DatahubProtos.FieldData.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.FieldData.Builder.class);
     }
@@ -901,12 +901,12 @@ public final class DatahubProtos {
         com.aliyun.datahub.client.model.protobuf.DatahubProtos.FieldDataOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return internal_static_FieldData_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_FieldData_descriptor;
       }
 
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return internal_static_FieldData_fieldAccessorTable
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_FieldData_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 com.aliyun.datahub.client.model.protobuf.DatahubProtos.FieldData.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.FieldData.Builder.class);
       }
@@ -942,11 +942,11 @@ public final class DatahubProtos {
 
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return internal_static_FieldData_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_FieldData_descriptor;
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.FieldData getDefaultInstanceForType() {
-        return getDefaultInstance();
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.FieldData.getDefaultInstance();
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.FieldData build() {
@@ -980,7 +980,7 @@ public final class DatahubProtos {
       }
 
       public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.FieldData other) {
-        if (other == getDefaultInstance()) return this;
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.FieldData.getDefaultInstance()) return this;
         if (other.hasValue()) {
           setValue(other.getValue());
         }
@@ -1162,12 +1162,12 @@ public final class DatahubProtos {
     }
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return internal_static_RecordAttributes_descriptor;
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordAttributes_descriptor;
     }
 
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return internal_static_RecordAttributes_fieldAccessorTable
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordAttributes_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordAttributes.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordAttributes.Builder.class);
     }
@@ -1347,12 +1347,12 @@ public final class DatahubProtos {
         com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordAttributesOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return internal_static_RecordAttributes_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordAttributes_descriptor;
       }
 
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return internal_static_RecordAttributes_fieldAccessorTable
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordAttributes_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordAttributes.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordAttributes.Builder.class);
       }
@@ -1393,11 +1393,11 @@ public final class DatahubProtos {
 
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return internal_static_RecordAttributes_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordAttributes_descriptor;
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordAttributes getDefaultInstanceForType() {
-        return getDefaultInstance();
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordAttributes.getDefaultInstance();
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordAttributes build() {
@@ -1434,7 +1434,7 @@ public final class DatahubProtos {
       }
 
       public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordAttributes other) {
-        if (other == getDefaultInstance()) return this;
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordAttributes.getDefaultInstance()) return this;
         if (attributesBuilder_ == null) {
           if (!other.attributes_.isEmpty()) {
             if (attributes_.isEmpty()) {
@@ -1850,12 +1850,12 @@ public final class DatahubProtos {
     }
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return internal_static_RecordData_descriptor;
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordData_descriptor;
     }
 
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return internal_static_RecordData_fieldAccessorTable
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordData_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordData.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordData.Builder.class);
     }
@@ -2029,12 +2029,12 @@ public final class DatahubProtos {
         com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordDataOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return internal_static_RecordData_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordData_descriptor;
       }
 
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return internal_static_RecordData_fieldAccessorTable
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordData_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordData.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordData.Builder.class);
       }
@@ -2075,11 +2075,11 @@ public final class DatahubProtos {
 
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return internal_static_RecordData_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordData_descriptor;
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordData getDefaultInstanceForType() {
-        return getDefaultInstance();
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordData.getDefaultInstance();
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordData build() {
@@ -2116,7 +2116,7 @@ public final class DatahubProtos {
       }
 
       public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordData other) {
-        if (other == getDefaultInstance()) return this;
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordData.getDefaultInstance()) return this;
         if (dataBuilder_ == null) {
           if (!other.data_.isEmpty()) {
             if (data_.isEmpty()) {
@@ -2538,6 +2538,15 @@ public final class DatahubProtos {
      * <code>required .RecordData data = 9;</code>
      */
     com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordDataOrBuilder getDataOrBuilder();
+
+    /**
+     * <code>optional int64 serial = 10 [default = -1];</code>
+     */
+    boolean hasSerial();
+    /**
+     * <code>optional int64 serial = 10 [default = -1];</code>
+     */
+    long getSerial();
   }
   /**
    * Protobuf type {@code RecordEntry}
@@ -2657,6 +2666,11 @@ public final class DatahubProtos {
               bitField0_ |= 0x00000100;
               break;
             }
+            case 80: {
+              bitField0_ |= 0x00000200;
+              serial_ = input.readInt64();
+              break;
+            }
           }
         }
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
@@ -2671,12 +2685,12 @@ public final class DatahubProtos {
     }
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return internal_static_RecordEntry_descriptor;
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordEntry_descriptor;
     }
 
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return internal_static_RecordEntry_fieldAccessorTable
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordEntry_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntry.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntry.Builder.class);
     }
@@ -2979,6 +2993,21 @@ public final class DatahubProtos {
       return data_;
     }
 
+    public static final int SERIAL_FIELD_NUMBER = 10;
+    private long serial_;
+    /**
+     * <code>optional int64 serial = 10 [default = -1];</code>
+     */
+    public boolean hasSerial() {
+      return ((bitField0_ & 0x00000200) == 0x00000200);
+    }
+    /**
+     * <code>optional int64 serial = 10 [default = -1];</code>
+     */
+    public long getSerial() {
+      return serial_;
+    }
+
     private void initFields() {
       shardId_ = "";
       hashKey_ = "";
@@ -2989,6 +3018,7 @@ public final class DatahubProtos {
       systemTime_ = 0L;
       attributes_ = com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordAttributes.getDefaultInstance();
       data_ = com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordData.getDefaultInstance();
+      serial_ = -1L;
     }
     private byte memoizedIsInitialized = -1;
     public final boolean isInitialized() {
@@ -3040,6 +3070,9 @@ public final class DatahubProtos {
       if (((bitField0_ & 0x00000100) == 0x00000100)) {
         output.writeMessage(9, data_);
       }
+      if (((bitField0_ & 0x00000200) == 0x00000200)) {
+        output.writeInt64(10, serial_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3084,6 +3117,10 @@ public final class DatahubProtos {
       if (((bitField0_ & 0x00000100) == 0x00000100)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(9, data_);
+      }
+      if (((bitField0_ & 0x00000200) == 0x00000200)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(10, serial_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSerializedSize = size;
@@ -3172,12 +3209,12 @@ public final class DatahubProtos {
         com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntryOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return internal_static_RecordEntry_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordEntry_descriptor;
       }
 
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return internal_static_RecordEntry_fieldAccessorTable
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordEntry_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntry.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntry.Builder.class);
       }
@@ -3230,6 +3267,8 @@ public final class DatahubProtos {
           dataBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000100);
+        serial_ = -1L;
+        bitField0_ = (bitField0_ & ~0x00000200);
         return this;
       }
 
@@ -3239,11 +3278,11 @@ public final class DatahubProtos {
 
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return internal_static_RecordEntry_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_RecordEntry_descriptor;
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntry getDefaultInstanceForType() {
-        return getDefaultInstance();
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntry.getDefaultInstance();
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntry build() {
@@ -3302,6 +3341,10 @@ public final class DatahubProtos {
         } else {
           result.data_ = dataBuilder_.build();
         }
+        if (((from_bitField0_ & 0x00000200) == 0x00000200)) {
+          to_bitField0_ |= 0x00000200;
+        }
+        result.serial_ = serial_;
         result.bitField0_ = to_bitField0_;
         onBuilt();
         return result;
@@ -3317,7 +3360,7 @@ public final class DatahubProtos {
       }
 
       public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntry other) {
-        if (other == getDefaultInstance()) return this;
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntry.getDefaultInstance()) return this;
         if (other.hasShardId()) {
           bitField0_ |= 0x00000001;
           shardId_ = other.shardId_;
@@ -3354,6 +3397,9 @@ public final class DatahubProtos {
         }
         if (other.hasData()) {
           mergeData(other.getData());
+        }
+        if (other.hasSerial()) {
+          setSerial(other.getSerial());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         return this;
@@ -4068,6 +4114,38 @@ public final class DatahubProtos {
         return dataBuilder_;
       }
 
+      private long serial_ = -1L;
+      /**
+       * <code>optional int64 serial = 10 [default = -1];</code>
+       */
+      public boolean hasSerial() {
+        return ((bitField0_ & 0x00000200) == 0x00000200);
+      }
+      /**
+       * <code>optional int64 serial = 10 [default = -1];</code>
+       */
+      public long getSerial() {
+        return serial_;
+      }
+      /**
+       * <code>optional int64 serial = 10 [default = -1];</code>
+       */
+      public Builder setSerial(long value) {
+        bitField0_ |= 0x00000200;
+        serial_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional int64 serial = 10 [default = -1];</code>
+       */
+      public Builder clearSerial() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        serial_ = -1L;
+        onChanged();
+        return this;
+      }
+
       // @@protoc_insertion_point(builder_scope:RecordEntry)
     }
 
@@ -4184,12 +4262,12 @@ public final class DatahubProtos {
     }
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return internal_static_PutRecordsRequest_descriptor;
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutRecordsRequest_descriptor;
     }
 
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return internal_static_PutRecordsRequest_fieldAccessorTable
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutRecordsRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsRequest.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsRequest.Builder.class);
     }
@@ -4369,12 +4447,12 @@ public final class DatahubProtos {
         com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return internal_static_PutRecordsRequest_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutRecordsRequest_descriptor;
       }
 
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return internal_static_PutRecordsRequest_fieldAccessorTable
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutRecordsRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsRequest.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsRequest.Builder.class);
       }
@@ -4415,11 +4493,11 @@ public final class DatahubProtos {
 
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return internal_static_PutRecordsRequest_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutRecordsRequest_descriptor;
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsRequest getDefaultInstanceForType() {
-        return getDefaultInstance();
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsRequest.getDefaultInstance();
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsRequest build() {
@@ -4456,7 +4534,7 @@ public final class DatahubProtos {
       }
 
       public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsRequest other) {
-        if (other == getDefaultInstance()) return this;
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsRequest.getDefaultInstance()) return this;
         if (recordsBuilder_ == null) {
           if (!other.records_.isEmpty()) {
             if (records_.isEmpty()) {
@@ -4891,12 +4969,12 @@ public final class DatahubProtos {
     }
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return internal_static_FailedRecord_descriptor;
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_FailedRecord_descriptor;
     }
 
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return internal_static_FailedRecord_fieldAccessorTable
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_FailedRecord_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               com.aliyun.datahub.client.model.protobuf.DatahubProtos.FailedRecord.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.FailedRecord.Builder.class);
     }
@@ -5155,12 +5233,12 @@ public final class DatahubProtos {
         com.aliyun.datahub.client.model.protobuf.DatahubProtos.FailedRecordOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return internal_static_FailedRecord_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_FailedRecord_descriptor;
       }
 
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return internal_static_FailedRecord_fieldAccessorTable
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_FailedRecord_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 com.aliyun.datahub.client.model.protobuf.DatahubProtos.FailedRecord.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.FailedRecord.Builder.class);
       }
@@ -5200,11 +5278,11 @@ public final class DatahubProtos {
 
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return internal_static_FailedRecord_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_FailedRecord_descriptor;
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.FailedRecord getDefaultInstanceForType() {
-        return getDefaultInstance();
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.FailedRecord.getDefaultInstance();
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.FailedRecord build() {
@@ -5246,7 +5324,7 @@ public final class DatahubProtos {
       }
 
       public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.FailedRecord other) {
-        if (other == getDefaultInstance()) return this;
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.FailedRecord.getDefaultInstance()) return this;
         if (other.hasIndex()) {
           setIndex(other.getIndex());
         }
@@ -5605,12 +5683,12 @@ public final class DatahubProtos {
     }
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return internal_static_PutRecordsResponse_descriptor;
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutRecordsResponse_descriptor;
     }
 
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return internal_static_PutRecordsResponse_fieldAccessorTable
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutRecordsResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsResponse.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsResponse.Builder.class);
     }
@@ -5814,12 +5892,12 @@ public final class DatahubProtos {
         com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return internal_static_PutRecordsResponse_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutRecordsResponse_descriptor;
       }
 
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return internal_static_PutRecordsResponse_fieldAccessorTable
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutRecordsResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsResponse.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsResponse.Builder.class);
       }
@@ -5862,11 +5940,11 @@ public final class DatahubProtos {
 
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return internal_static_PutRecordsResponse_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutRecordsResponse_descriptor;
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsResponse getDefaultInstanceForType() {
-        return getDefaultInstance();
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsResponse.getDefaultInstance();
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsResponse build() {
@@ -5909,7 +5987,7 @@ public final class DatahubProtos {
       }
 
       public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsResponse other) {
-        if (other == getDefaultInstance()) return this;
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutRecordsResponse.getDefaultInstance()) return this;
         if (other.hasFailedCount()) {
           setFailedCount(other.getFailedCount());
         }
@@ -6281,6 +6359,20 @@ public final class DatahubProtos {
      * <code>optional int32 limit = 2 [default = 1];</code>
      */
     int getLimit();
+
+    /**
+     * <code>optional string filter = 3;</code>
+     */
+    boolean hasFilter();
+    /**
+     * <code>optional string filter = 3;</code>
+     */
+    java.lang.String getFilter();
+    /**
+     * <code>optional string filter = 3;</code>
+     */
+    com.google.protobuf.ByteString
+        getFilterBytes();
   }
   /**
    * Protobuf type {@code GetRecordsRequest}
@@ -6345,6 +6437,12 @@ public final class DatahubProtos {
               limit_ = input.readInt32();
               break;
             }
+            case 26: {
+              com.google.protobuf.ByteString bs = input.readBytes();
+              bitField0_ |= 0x00000004;
+              filter_ = bs;
+              break;
+            }
           }
         }
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
@@ -6359,12 +6457,12 @@ public final class DatahubProtos {
     }
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return internal_static_GetRecordsRequest_descriptor;
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetRecordsRequest_descriptor;
     }
 
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return internal_static_GetRecordsRequest_fieldAccessorTable
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetRecordsRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsRequest.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsRequest.Builder.class);
     }
@@ -6442,9 +6540,52 @@ public final class DatahubProtos {
       return limit_;
     }
 
+    public static final int FILTER_FIELD_NUMBER = 3;
+    private java.lang.Object filter_;
+    /**
+     * <code>optional string filter = 3;</code>
+     */
+    public boolean hasFilter() {
+      return ((bitField0_ & 0x00000004) == 0x00000004);
+    }
+    /**
+     * <code>optional string filter = 3;</code>
+     */
+    public java.lang.String getFilter() {
+      java.lang.Object ref = filter_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        if (bs.isValidUtf8()) {
+          filter_ = s;
+        }
+        return s;
+      }
+    }
+    /**
+     * <code>optional string filter = 3;</code>
+     */
+    public com.google.protobuf.ByteString
+        getFilterBytes() {
+      java.lang.Object ref = filter_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        filter_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private void initFields() {
       cursor_ = "";
       limit_ = 1;
+      filter_ = "";
     }
     private byte memoizedIsInitialized = -1;
     public final boolean isInitialized() {
@@ -6469,6 +6610,9 @@ public final class DatahubProtos {
       if (((bitField0_ & 0x00000002) == 0x00000002)) {
         output.writeInt32(2, limit_);
       }
+      if (((bitField0_ & 0x00000004) == 0x00000004)) {
+        output.writeBytes(3, getFilterBytes());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -6485,6 +6629,10 @@ public final class DatahubProtos {
       if (((bitField0_ & 0x00000002) == 0x00000002)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(2, limit_);
+      }
+      if (((bitField0_ & 0x00000004) == 0x00000004)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(3, getFilterBytes());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSerializedSize = size;
@@ -6573,12 +6721,12 @@ public final class DatahubProtos {
         com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return internal_static_GetRecordsRequest_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetRecordsRequest_descriptor;
       }
 
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return internal_static_GetRecordsRequest_fieldAccessorTable
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetRecordsRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsRequest.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsRequest.Builder.class);
       }
@@ -6607,6 +6755,8 @@ public final class DatahubProtos {
         bitField0_ = (bitField0_ & ~0x00000001);
         limit_ = 1;
         bitField0_ = (bitField0_ & ~0x00000002);
+        filter_ = "";
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -6616,11 +6766,11 @@ public final class DatahubProtos {
 
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return internal_static_GetRecordsRequest_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetRecordsRequest_descriptor;
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsRequest getDefaultInstanceForType() {
-        return getDefaultInstance();
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsRequest.getDefaultInstance();
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsRequest build() {
@@ -6643,6 +6793,10 @@ public final class DatahubProtos {
           to_bitField0_ |= 0x00000002;
         }
         result.limit_ = limit_;
+        if (((from_bitField0_ & 0x00000004) == 0x00000004)) {
+          to_bitField0_ |= 0x00000004;
+        }
+        result.filter_ = filter_;
         result.bitField0_ = to_bitField0_;
         onBuilt();
         return result;
@@ -6658,7 +6812,7 @@ public final class DatahubProtos {
       }
 
       public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsRequest other) {
-        if (other == getDefaultInstance()) return this;
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsRequest.getDefaultInstance()) return this;
         if (other.hasCursor()) {
           bitField0_ |= 0x00000001;
           cursor_ = other.cursor_;
@@ -6666,6 +6820,11 @@ public final class DatahubProtos {
         }
         if (other.hasLimit()) {
           setLimit(other.getLimit());
+        }
+        if (other.hasFilter()) {
+          bitField0_ |= 0x00000004;
+          filter_ = other.filter_;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         return this;
@@ -6806,6 +6965,82 @@ public final class DatahubProtos {
         return this;
       }
 
+      private java.lang.Object filter_ = "";
+      /**
+       * <code>optional string filter = 3;</code>
+       */
+      public boolean hasFilter() {
+        return ((bitField0_ & 0x00000004) == 0x00000004);
+      }
+      /**
+       * <code>optional string filter = 3;</code>
+       */
+      public java.lang.String getFilter() {
+        java.lang.Object ref = filter_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          if (bs.isValidUtf8()) {
+            filter_ = s;
+          }
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>optional string filter = 3;</code>
+       */
+      public com.google.protobuf.ByteString
+          getFilterBytes() {
+        java.lang.Object ref = filter_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          filter_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>optional string filter = 3;</code>
+       */
+      public Builder setFilter(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  bitField0_ |= 0x00000004;
+        filter_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string filter = 3;</code>
+       */
+      public Builder clearFilter() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        filter_ = getDefaultInstance().getFilter();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string filter = 3;</code>
+       */
+      public Builder setFilterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  bitField0_ |= 0x00000004;
+        filter_ = value;
+        onChanged();
+        return this;
+      }
+
       // @@protoc_insertion_point(builder_scope:GetRecordsRequest)
     }
 
@@ -6876,6 +7111,24 @@ public final class DatahubProtos {
      */
     com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntryOrBuilder getRecordsOrBuilder(
         int index);
+
+    /**
+     * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+     */
+    boolean hasLatestSequence();
+    /**
+     * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+     */
+    long getLatestSequence();
+
+    /**
+     * <code>optional int64 latest_time = 6 [default = -1];</code>
+     */
+    boolean hasLatestTime();
+    /**
+     * <code>optional int64 latest_time = 6 [default = -1];</code>
+     */
+    long getLatestTime();
   }
   /**
    * Protobuf type {@code GetRecordsResponse}
@@ -6953,6 +7206,16 @@ public final class DatahubProtos {
               records_.add(input.readMessage(com.aliyun.datahub.client.model.protobuf.DatahubProtos.RecordEntry.PARSER, extensionRegistry));
               break;
             }
+            case 40: {
+              bitField0_ |= 0x00000008;
+              latestSequence_ = input.readInt64();
+              break;
+            }
+            case 48: {
+              bitField0_ |= 0x00000010;
+              latestTime_ = input.readInt64();
+              break;
+            }
           }
         }
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
@@ -6970,12 +7233,12 @@ public final class DatahubProtos {
     }
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return internal_static_GetRecordsResponse_descriptor;
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetRecordsResponse_descriptor;
     }
 
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return internal_static_GetRecordsResponse_fieldAccessorTable
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetRecordsResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsResponse.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsResponse.Builder.class);
     }
@@ -7103,11 +7366,43 @@ public final class DatahubProtos {
       return records_.get(index);
     }
 
+    public static final int LATEST_SEQUENCE_FIELD_NUMBER = 5;
+    private long latestSequence_;
+    /**
+     * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+     */
+    public boolean hasLatestSequence() {
+      return ((bitField0_ & 0x00000008) == 0x00000008);
+    }
+    /**
+     * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+     */
+    public long getLatestSequence() {
+      return latestSequence_;
+    }
+
+    public static final int LATEST_TIME_FIELD_NUMBER = 6;
+    private long latestTime_;
+    /**
+     * <code>optional int64 latest_time = 6 [default = -1];</code>
+     */
+    public boolean hasLatestTime() {
+      return ((bitField0_ & 0x00000010) == 0x00000010);
+    }
+    /**
+     * <code>optional int64 latest_time = 6 [default = -1];</code>
+     */
+    public long getLatestTime() {
+      return latestTime_;
+    }
+
     private void initFields() {
       nextCursor_ = "";
       recordCount_ = 0;
       startSequence_ = 0L;
       records_ = java.util.Collections.emptyList();
+      latestSequence_ = -1L;
+      latestTime_ = -1L;
     }
     private byte memoizedIsInitialized = -1;
     public final boolean isInitialized() {
@@ -7148,6 +7443,12 @@ public final class DatahubProtos {
       for (int i = 0; i < records_.size(); i++) {
         output.writeMessage(4, records_.get(i));
       }
+      if (((bitField0_ & 0x00000008) == 0x00000008)) {
+        output.writeInt64(5, latestSequence_);
+      }
+      if (((bitField0_ & 0x00000010) == 0x00000010)) {
+        output.writeInt64(6, latestTime_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -7172,6 +7473,14 @@ public final class DatahubProtos {
       for (int i = 0; i < records_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, records_.get(i));
+      }
+      if (((bitField0_ & 0x00000008) == 0x00000008)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, latestSequence_);
+      }
+      if (((bitField0_ & 0x00000010) == 0x00000010)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, latestTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSerializedSize = size;
@@ -7260,12 +7569,12 @@ public final class DatahubProtos {
         com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return internal_static_GetRecordsResponse_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetRecordsResponse_descriptor;
       }
 
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return internal_static_GetRecordsResponse_fieldAccessorTable
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetRecordsResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsResponse.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsResponse.Builder.class);
       }
@@ -7303,6 +7612,10 @@ public final class DatahubProtos {
         } else {
           recordsBuilder_.clear();
         }
+        latestSequence_ = -1L;
+        bitField0_ = (bitField0_ & ~0x00000010);
+        latestTime_ = -1L;
+        bitField0_ = (bitField0_ & ~0x00000020);
         return this;
       }
 
@@ -7312,11 +7625,11 @@ public final class DatahubProtos {
 
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return internal_static_GetRecordsResponse_descriptor;
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetRecordsResponse_descriptor;
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsResponse getDefaultInstanceForType() {
-        return getDefaultInstance();
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsResponse.getDefaultInstance();
       }
 
       public com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsResponse build() {
@@ -7352,6 +7665,14 @@ public final class DatahubProtos {
         } else {
           result.records_ = recordsBuilder_.build();
         }
+        if (((from_bitField0_ & 0x00000010) == 0x00000010)) {
+          to_bitField0_ |= 0x00000008;
+        }
+        result.latestSequence_ = latestSequence_;
+        if (((from_bitField0_ & 0x00000020) == 0x00000020)) {
+          to_bitField0_ |= 0x00000010;
+        }
+        result.latestTime_ = latestTime_;
         result.bitField0_ = to_bitField0_;
         onBuilt();
         return result;
@@ -7367,7 +7688,7 @@ public final class DatahubProtos {
       }
 
       public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsResponse other) {
-        if (other == getDefaultInstance()) return this;
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetRecordsResponse.getDefaultInstance()) return this;
         if (other.hasNextCursor()) {
           bitField0_ |= 0x00000001;
           nextCursor_ = other.nextCursor_;
@@ -7404,6 +7725,12 @@ public final class DatahubProtos {
               recordsBuilder_.addAllMessages(other.records_);
             }
           }
+        }
+        if (other.hasLatestSequence()) {
+          setLatestSequence(other.getLatestSequence());
+        }
+        if (other.hasLatestTime()) {
+          setLatestTime(other.getLatestTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         return this;
@@ -7826,6 +8153,70 @@ public final class DatahubProtos {
         return recordsBuilder_;
       }
 
+      private long latestSequence_ = -1L;
+      /**
+       * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+       */
+      public boolean hasLatestSequence() {
+        return ((bitField0_ & 0x00000010) == 0x00000010);
+      }
+      /**
+       * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+       */
+      public long getLatestSequence() {
+        return latestSequence_;
+      }
+      /**
+       * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+       */
+      public Builder setLatestSequence(long value) {
+        bitField0_ |= 0x00000010;
+        latestSequence_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+       */
+      public Builder clearLatestSequence() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        latestSequence_ = -1L;
+        onChanged();
+        return this;
+      }
+
+      private long latestTime_ = -1L;
+      /**
+       * <code>optional int64 latest_time = 6 [default = -1];</code>
+       */
+      public boolean hasLatestTime() {
+        return ((bitField0_ & 0x00000020) == 0x00000020);
+      }
+      /**
+       * <code>optional int64 latest_time = 6 [default = -1];</code>
+       */
+      public long getLatestTime() {
+        return latestTime_;
+      }
+      /**
+       * <code>optional int64 latest_time = 6 [default = -1];</code>
+       */
+      public Builder setLatestTime(long value) {
+        bitField0_ |= 0x00000020;
+        latestTime_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional int64 latest_time = 6 [default = -1];</code>
+       */
+      public Builder clearLatestTime() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        latestTime_ = -1L;
+        onChanged();
+        return this;
+      }
+
       // @@protoc_insertion_point(builder_scope:GetRecordsResponse)
     }
 
@@ -7835,6 +8226,2794 @@ public final class DatahubProtos {
     }
 
     // @@protoc_insertion_point(class_scope:GetRecordsResponse)
+  }
+
+  public interface BinaryRecordEntryOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:BinaryRecordEntry)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>optional string cursor = 1;</code>
+     */
+    boolean hasCursor();
+    /**
+     * <code>optional string cursor = 1;</code>
+     */
+    java.lang.String getCursor();
+    /**
+     * <code>optional string cursor = 1;</code>
+     */
+    com.google.protobuf.ByteString
+        getCursorBytes();
+
+    /**
+     * <code>optional string next_cursor = 2;</code>
+     */
+    boolean hasNextCursor();
+    /**
+     * <code>optional string next_cursor = 2;</code>
+     */
+    java.lang.String getNextCursor();
+    /**
+     * <code>optional string next_cursor = 2;</code>
+     */
+    com.google.protobuf.ByteString
+        getNextCursorBytes();
+
+    /**
+     * <code>optional int64 sequence = 3;</code>
+     */
+    boolean hasSequence();
+    /**
+     * <code>optional int64 sequence = 3;</code>
+     */
+    long getSequence();
+
+    /**
+     * <code>optional int64 system_time = 4;</code>
+     */
+    boolean hasSystemTime();
+    /**
+     * <code>optional int64 system_time = 4;</code>
+     */
+    long getSystemTime();
+
+    /**
+     * <code>optional uint32 serial = 5 [default = 0];</code>
+     */
+    boolean hasSerial();
+    /**
+     * <code>optional uint32 serial = 5 [default = 0];</code>
+     */
+    int getSerial();
+
+    /**
+     * <code>optional bytes data = 6;</code>
+     */
+    boolean hasData();
+    /**
+     * <code>optional bytes data = 6;</code>
+     */
+    com.google.protobuf.ByteString getData();
+  }
+  /**
+   * Protobuf type {@code BinaryRecordEntry}
+   */
+  public static final class BinaryRecordEntry extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:BinaryRecordEntry)
+      BinaryRecordEntryOrBuilder {
+    // Use BinaryRecordEntry.newBuilder() to construct.
+    private BinaryRecordEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+      this.unknownFields = builder.getUnknownFields();
+    }
+    private BinaryRecordEntry(boolean noInit) { this.unknownFields = com.google.protobuf.UnknownFieldSet.getDefaultInstance(); }
+
+    private static final BinaryRecordEntry defaultInstance;
+    public static BinaryRecordEntry getDefaultInstance() {
+      return defaultInstance;
+    }
+
+    public BinaryRecordEntry getDefaultInstanceForType() {
+      return defaultInstance;
+    }
+
+    private final com.google.protobuf.UnknownFieldSet unknownFields;
+    @java.lang.Override
+    public final com.google.protobuf.UnknownFieldSet
+        getUnknownFields() {
+      return this.unknownFields;
+    }
+    private BinaryRecordEntry(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      initFields();
+      int mutable_bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields =
+          com.google.protobuf.UnknownFieldSet.newBuilder();
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            default: {
+              if (!parseUnknownField(input, unknownFields,
+                                     extensionRegistry, tag)) {
+                done = true;
+              }
+              break;
+            }
+            case 10: {
+              com.google.protobuf.ByteString bs = input.readBytes();
+              bitField0_ |= 0x00000001;
+              cursor_ = bs;
+              break;
+            }
+            case 18: {
+              com.google.protobuf.ByteString bs = input.readBytes();
+              bitField0_ |= 0x00000002;
+              nextCursor_ = bs;
+              break;
+            }
+            case 24: {
+              bitField0_ |= 0x00000004;
+              sequence_ = input.readInt64();
+              break;
+            }
+            case 32: {
+              bitField0_ |= 0x00000008;
+              systemTime_ = input.readInt64();
+              break;
+            }
+            case 40: {
+              bitField0_ |= 0x00000010;
+              serial_ = input.readUInt32();
+              break;
+            }
+            case 50: {
+              bitField0_ |= 0x00000020;
+              data_ = input.readBytes();
+              break;
+            }
+          }
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(this);
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(
+            e.getMessage()).setUnfinishedMessage(this);
+      } finally {
+        this.unknownFields = unknownFields.build();
+        makeExtensionsImmutable();
+      }
+    }
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_BinaryRecordEntry_descriptor;
+    }
+
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_BinaryRecordEntry_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder.class);
+    }
+
+    public static com.google.protobuf.Parser<BinaryRecordEntry> PARSER =
+        new com.google.protobuf.AbstractParser<BinaryRecordEntry>() {
+      public BinaryRecordEntry parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return new BinaryRecordEntry(input, extensionRegistry);
+      }
+    };
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BinaryRecordEntry> getParserForType() {
+      return PARSER;
+    }
+
+    private int bitField0_;
+    public static final int CURSOR_FIELD_NUMBER = 1;
+    private java.lang.Object cursor_;
+    /**
+     * <code>optional string cursor = 1;</code>
+     */
+    public boolean hasCursor() {
+      return ((bitField0_ & 0x00000001) == 0x00000001);
+    }
+    /**
+     * <code>optional string cursor = 1;</code>
+     */
+    public java.lang.String getCursor() {
+      java.lang.Object ref = cursor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        if (bs.isValidUtf8()) {
+          cursor_ = s;
+        }
+        return s;
+      }
+    }
+    /**
+     * <code>optional string cursor = 1;</code>
+     */
+    public com.google.protobuf.ByteString
+        getCursorBytes() {
+      java.lang.Object ref = cursor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        cursor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NEXT_CURSOR_FIELD_NUMBER = 2;
+    private java.lang.Object nextCursor_;
+    /**
+     * <code>optional string next_cursor = 2;</code>
+     */
+    public boolean hasNextCursor() {
+      return ((bitField0_ & 0x00000002) == 0x00000002);
+    }
+    /**
+     * <code>optional string next_cursor = 2;</code>
+     */
+    public java.lang.String getNextCursor() {
+      java.lang.Object ref = nextCursor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        if (bs.isValidUtf8()) {
+          nextCursor_ = s;
+        }
+        return s;
+      }
+    }
+    /**
+     * <code>optional string next_cursor = 2;</code>
+     */
+    public com.google.protobuf.ByteString
+        getNextCursorBytes() {
+      java.lang.Object ref = nextCursor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        nextCursor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SEQUENCE_FIELD_NUMBER = 3;
+    private long sequence_;
+    /**
+     * <code>optional int64 sequence = 3;</code>
+     */
+    public boolean hasSequence() {
+      return ((bitField0_ & 0x00000004) == 0x00000004);
+    }
+    /**
+     * <code>optional int64 sequence = 3;</code>
+     */
+    public long getSequence() {
+      return sequence_;
+    }
+
+    public static final int SYSTEM_TIME_FIELD_NUMBER = 4;
+    private long systemTime_;
+    /**
+     * <code>optional int64 system_time = 4;</code>
+     */
+    public boolean hasSystemTime() {
+      return ((bitField0_ & 0x00000008) == 0x00000008);
+    }
+    /**
+     * <code>optional int64 system_time = 4;</code>
+     */
+    public long getSystemTime() {
+      return systemTime_;
+    }
+
+    public static final int SERIAL_FIELD_NUMBER = 5;
+    private int serial_;
+    /**
+     * <code>optional uint32 serial = 5 [default = 0];</code>
+     */
+    public boolean hasSerial() {
+      return ((bitField0_ & 0x00000010) == 0x00000010);
+    }
+    /**
+     * <code>optional uint32 serial = 5 [default = 0];</code>
+     */
+    public int getSerial() {
+      return serial_;
+    }
+
+    public static final int DATA_FIELD_NUMBER = 6;
+    private com.google.protobuf.ByteString data_;
+    /**
+     * <code>optional bytes data = 6;</code>
+     */
+    public boolean hasData() {
+      return ((bitField0_ & 0x00000020) == 0x00000020);
+    }
+    /**
+     * <code>optional bytes data = 6;</code>
+     */
+    public com.google.protobuf.ByteString getData() {
+      return data_;
+    }
+
+    private void initFields() {
+      cursor_ = "";
+      nextCursor_ = "";
+      sequence_ = 0L;
+      systemTime_ = 0L;
+      serial_ = 0;
+      data_ = com.google.protobuf.ByteString.EMPTY;
+    }
+    private byte memoizedIsInitialized = -1;
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      getSerializedSize();
+      if (((bitField0_ & 0x00000001) == 0x00000001)) {
+        output.writeBytes(1, getCursorBytes());
+      }
+      if (((bitField0_ & 0x00000002) == 0x00000002)) {
+        output.writeBytes(2, getNextCursorBytes());
+      }
+      if (((bitField0_ & 0x00000004) == 0x00000004)) {
+        output.writeInt64(3, sequence_);
+      }
+      if (((bitField0_ & 0x00000008) == 0x00000008)) {
+        output.writeInt64(4, systemTime_);
+      }
+      if (((bitField0_ & 0x00000010) == 0x00000010)) {
+        output.writeUInt32(5, serial_);
+      }
+      if (((bitField0_ & 0x00000020) == 0x00000020)) {
+        output.writeBytes(6, data_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    private int memoizedSerializedSize = -1;
+    public int getSerializedSize() {
+      int size = memoizedSerializedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (((bitField0_ & 0x00000001) == 0x00000001)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(1, getCursorBytes());
+      }
+      if (((bitField0_ & 0x00000002) == 0x00000002)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(2, getNextCursorBytes());
+      }
+      if (((bitField0_ & 0x00000004) == 0x00000004)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, sequence_);
+      }
+      if (((bitField0_ & 0x00000008) == 0x00000008)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, systemTime_);
+      }
+      if (((bitField0_ & 0x00000010) == 0x00000010)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, serial_);
+      }
+      if (((bitField0_ & 0x00000020) == 0x00000020)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(6, data_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSerializedSize = size;
+      return size;
+    }
+
+    private static final long serialVersionUID = 0L;
+    @java.lang.Override
+    protected java.lang.Object writeReplace()
+        throws java.io.ObjectStreamException {
+      return super.writeReplace();
+    }
+
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return PARSER.parseDelimitedFrom(input);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return PARSER.parseDelimitedFrom(input, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() { return Builder.create(); }
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder(com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry prototype) {
+      return newBuilder().mergeFrom(prototype);
+    }
+    public Builder toBuilder() { return newBuilder(this); }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code BinaryRecordEntry}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:BinaryRecordEntry)
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_BinaryRecordEntry_descriptor;
+      }
+
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_BinaryRecordEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder.class);
+      }
+
+      // Construct using com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.newBuilder()
+      private Builder() {
+        maybeForceBuilderInitialization();
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders) {
+        }
+      }
+      private static Builder create() {
+        return new Builder();
+      }
+
+      public Builder clear() {
+        super.clear();
+        cursor_ = "";
+        bitField0_ = (bitField0_ & ~0x00000001);
+        nextCursor_ = "";
+        bitField0_ = (bitField0_ & ~0x00000002);
+        sequence_ = 0L;
+        bitField0_ = (bitField0_ & ~0x00000004);
+        systemTime_ = 0L;
+        bitField0_ = (bitField0_ & ~0x00000008);
+        serial_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000010);
+        data_ = com.google.protobuf.ByteString.EMPTY;
+        bitField0_ = (bitField0_ & ~0x00000020);
+        return this;
+      }
+
+      public Builder clone() {
+        return create().mergeFrom(buildPartial());
+      }
+
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_BinaryRecordEntry_descriptor;
+      }
+
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry getDefaultInstanceForType() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.getDefaultInstance();
+      }
+
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry build() {
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry buildPartial() {
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry result = new com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry(this);
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) == 0x00000001)) {
+          to_bitField0_ |= 0x00000001;
+        }
+        result.cursor_ = cursor_;
+        if (((from_bitField0_ & 0x00000002) == 0x00000002)) {
+          to_bitField0_ |= 0x00000002;
+        }
+        result.nextCursor_ = nextCursor_;
+        if (((from_bitField0_ & 0x00000004) == 0x00000004)) {
+          to_bitField0_ |= 0x00000004;
+        }
+        result.sequence_ = sequence_;
+        if (((from_bitField0_ & 0x00000008) == 0x00000008)) {
+          to_bitField0_ |= 0x00000008;
+        }
+        result.systemTime_ = systemTime_;
+        if (((from_bitField0_ & 0x00000010) == 0x00000010)) {
+          to_bitField0_ |= 0x00000010;
+        }
+        result.serial_ = serial_;
+        if (((from_bitField0_ & 0x00000020) == 0x00000020)) {
+          to_bitField0_ |= 0x00000020;
+        }
+        result.data_ = data_;
+        result.bitField0_ = to_bitField0_;
+        onBuilt();
+        return result;
+      }
+
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry) {
+          return mergeFrom((com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry other) {
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.getDefaultInstance()) return this;
+        if (other.hasCursor()) {
+          bitField0_ |= 0x00000001;
+          cursor_ = other.cursor_;
+          onChanged();
+        }
+        if (other.hasNextCursor()) {
+          bitField0_ |= 0x00000002;
+          nextCursor_ = other.nextCursor_;
+          onChanged();
+        }
+        if (other.hasSequence()) {
+          setSequence(other.getSequence());
+        }
+        if (other.hasSystemTime()) {
+          setSystemTime(other.getSystemTime());
+        }
+        if (other.hasSerial()) {
+          setSerial(other.getSerial());
+        }
+        if (other.hasData()) {
+          setData(other.getData());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        return this;
+      }
+
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry parsedMessage = null;
+        try {
+          parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          parsedMessage = (com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry) e.getUnfinishedMessage();
+          throw e;
+        } finally {
+          if (parsedMessage != null) {
+            mergeFrom(parsedMessage);
+          }
+        }
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object cursor_ = "";
+      /**
+       * <code>optional string cursor = 1;</code>
+       */
+      public boolean hasCursor() {
+        return ((bitField0_ & 0x00000001) == 0x00000001);
+      }
+      /**
+       * <code>optional string cursor = 1;</code>
+       */
+      public java.lang.String getCursor() {
+        java.lang.Object ref = cursor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          if (bs.isValidUtf8()) {
+            cursor_ = s;
+          }
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>optional string cursor = 1;</code>
+       */
+      public com.google.protobuf.ByteString
+          getCursorBytes() {
+        java.lang.Object ref = cursor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          cursor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>optional string cursor = 1;</code>
+       */
+      public Builder setCursor(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  bitField0_ |= 0x00000001;
+        cursor_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string cursor = 1;</code>
+       */
+      public Builder clearCursor() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        cursor_ = getDefaultInstance().getCursor();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string cursor = 1;</code>
+       */
+      public Builder setCursorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  bitField0_ |= 0x00000001;
+        cursor_ = value;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object nextCursor_ = "";
+      /**
+       * <code>optional string next_cursor = 2;</code>
+       */
+      public boolean hasNextCursor() {
+        return ((bitField0_ & 0x00000002) == 0x00000002);
+      }
+      /**
+       * <code>optional string next_cursor = 2;</code>
+       */
+      public java.lang.String getNextCursor() {
+        java.lang.Object ref = nextCursor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          if (bs.isValidUtf8()) {
+            nextCursor_ = s;
+          }
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>optional string next_cursor = 2;</code>
+       */
+      public com.google.protobuf.ByteString
+          getNextCursorBytes() {
+        java.lang.Object ref = nextCursor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          nextCursor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>optional string next_cursor = 2;</code>
+       */
+      public Builder setNextCursor(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  bitField0_ |= 0x00000002;
+        nextCursor_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string next_cursor = 2;</code>
+       */
+      public Builder clearNextCursor() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        nextCursor_ = getDefaultInstance().getNextCursor();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string next_cursor = 2;</code>
+       */
+      public Builder setNextCursorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  bitField0_ |= 0x00000002;
+        nextCursor_ = value;
+        onChanged();
+        return this;
+      }
+
+      private long sequence_ ;
+      /**
+       * <code>optional int64 sequence = 3;</code>
+       */
+      public boolean hasSequence() {
+        return ((bitField0_ & 0x00000004) == 0x00000004);
+      }
+      /**
+       * <code>optional int64 sequence = 3;</code>
+       */
+      public long getSequence() {
+        return sequence_;
+      }
+      /**
+       * <code>optional int64 sequence = 3;</code>
+       */
+      public Builder setSequence(long value) {
+        bitField0_ |= 0x00000004;
+        sequence_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional int64 sequence = 3;</code>
+       */
+      public Builder clearSequence() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        sequence_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long systemTime_ ;
+      /**
+       * <code>optional int64 system_time = 4;</code>
+       */
+      public boolean hasSystemTime() {
+        return ((bitField0_ & 0x00000008) == 0x00000008);
+      }
+      /**
+       * <code>optional int64 system_time = 4;</code>
+       */
+      public long getSystemTime() {
+        return systemTime_;
+      }
+      /**
+       * <code>optional int64 system_time = 4;</code>
+       */
+      public Builder setSystemTime(long value) {
+        bitField0_ |= 0x00000008;
+        systemTime_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional int64 system_time = 4;</code>
+       */
+      public Builder clearSystemTime() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        systemTime_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private int serial_ ;
+      /**
+       * <code>optional uint32 serial = 5 [default = 0];</code>
+       */
+      public boolean hasSerial() {
+        return ((bitField0_ & 0x00000010) == 0x00000010);
+      }
+      /**
+       * <code>optional uint32 serial = 5 [default = 0];</code>
+       */
+      public int getSerial() {
+        return serial_;
+      }
+      /**
+       * <code>optional uint32 serial = 5 [default = 0];</code>
+       */
+      public Builder setSerial(int value) {
+        bitField0_ |= 0x00000010;
+        serial_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional uint32 serial = 5 [default = 0];</code>
+       */
+      public Builder clearSerial() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        serial_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.ByteString data_ = com.google.protobuf.ByteString.EMPTY;
+      /**
+       * <code>optional bytes data = 6;</code>
+       */
+      public boolean hasData() {
+        return ((bitField0_ & 0x00000020) == 0x00000020);
+      }
+      /**
+       * <code>optional bytes data = 6;</code>
+       */
+      public com.google.protobuf.ByteString getData() {
+        return data_;
+      }
+      /**
+       * <code>optional bytes data = 6;</code>
+       */
+      public Builder setData(com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  bitField0_ |= 0x00000020;
+        data_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional bytes data = 6;</code>
+       */
+      public Builder clearData() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        data_ = getDefaultInstance().getData();
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:BinaryRecordEntry)
+    }
+
+    static {
+      defaultInstance = new BinaryRecordEntry(true);
+      defaultInstance.initFields();
+    }
+
+    // @@protoc_insertion_point(class_scope:BinaryRecordEntry)
+  }
+
+  public interface PutBinaryRecordsRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:PutBinaryRecordsRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .BinaryRecordEntry records = 1;</code>
+     */
+    java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> 
+        getRecordsList();
+    /**
+     * <code>repeated .BinaryRecordEntry records = 1;</code>
+     */
+    com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry getRecords(int index);
+    /**
+     * <code>repeated .BinaryRecordEntry records = 1;</code>
+     */
+    int getRecordsCount();
+    /**
+     * <code>repeated .BinaryRecordEntry records = 1;</code>
+     */
+    java.util.List<? extends com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder> 
+        getRecordsOrBuilderList();
+    /**
+     * <code>repeated .BinaryRecordEntry records = 1;</code>
+     */
+    com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder getRecordsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code PutBinaryRecordsRequest}
+   */
+  public static final class PutBinaryRecordsRequest extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:PutBinaryRecordsRequest)
+      PutBinaryRecordsRequestOrBuilder {
+    // Use PutBinaryRecordsRequest.newBuilder() to construct.
+    private PutBinaryRecordsRequest(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+      this.unknownFields = builder.getUnknownFields();
+    }
+    private PutBinaryRecordsRequest(boolean noInit) { this.unknownFields = com.google.protobuf.UnknownFieldSet.getDefaultInstance(); }
+
+    private static final PutBinaryRecordsRequest defaultInstance;
+    public static PutBinaryRecordsRequest getDefaultInstance() {
+      return defaultInstance;
+    }
+
+    public PutBinaryRecordsRequest getDefaultInstanceForType() {
+      return defaultInstance;
+    }
+
+    private final com.google.protobuf.UnknownFieldSet unknownFields;
+    @java.lang.Override
+    public final com.google.protobuf.UnknownFieldSet
+        getUnknownFields() {
+      return this.unknownFields;
+    }
+    private PutBinaryRecordsRequest(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      initFields();
+      int mutable_bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields =
+          com.google.protobuf.UnknownFieldSet.newBuilder();
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            default: {
+              if (!parseUnknownField(input, unknownFields,
+                                     extensionRegistry, tag)) {
+                done = true;
+              }
+              break;
+            }
+            case 10: {
+              if (!((mutable_bitField0_ & 0x00000001) == 0x00000001)) {
+                records_ = new java.util.ArrayList<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry>();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              records_.add(input.readMessage(com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.PARSER, extensionRegistry));
+              break;
+            }
+          }
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(this);
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(
+            e.getMessage()).setUnfinishedMessage(this);
+      } finally {
+        if (((mutable_bitField0_ & 0x00000001) == 0x00000001)) {
+          records_ = java.util.Collections.unmodifiableList(records_);
+        }
+        this.unknownFields = unknownFields.build();
+        makeExtensionsImmutable();
+      }
+    }
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutBinaryRecordsRequest_descriptor;
+    }
+
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutBinaryRecordsRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest.Builder.class);
+    }
+
+    public static com.google.protobuf.Parser<PutBinaryRecordsRequest> PARSER =
+        new com.google.protobuf.AbstractParser<PutBinaryRecordsRequest>() {
+      public PutBinaryRecordsRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return new PutBinaryRecordsRequest(input, extensionRegistry);
+      }
+    };
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PutBinaryRecordsRequest> getParserForType() {
+      return PARSER;
+    }
+
+    public static final int RECORDS_FIELD_NUMBER = 1;
+    private java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> records_;
+    /**
+     * <code>repeated .BinaryRecordEntry records = 1;</code>
+     */
+    public java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> getRecordsList() {
+      return records_;
+    }
+    /**
+     * <code>repeated .BinaryRecordEntry records = 1;</code>
+     */
+    public java.util.List<? extends com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder> 
+        getRecordsOrBuilderList() {
+      return records_;
+    }
+    /**
+     * <code>repeated .BinaryRecordEntry records = 1;</code>
+     */
+    public int getRecordsCount() {
+      return records_.size();
+    }
+    /**
+     * <code>repeated .BinaryRecordEntry records = 1;</code>
+     */
+    public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry getRecords(int index) {
+      return records_.get(index);
+    }
+    /**
+     * <code>repeated .BinaryRecordEntry records = 1;</code>
+     */
+    public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder getRecordsOrBuilder(
+        int index) {
+      return records_.get(index);
+    }
+
+    private void initFields() {
+      records_ = java.util.Collections.emptyList();
+    }
+    private byte memoizedIsInitialized = -1;
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      getSerializedSize();
+      for (int i = 0; i < records_.size(); i++) {
+        output.writeMessage(1, records_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    private int memoizedSerializedSize = -1;
+    public int getSerializedSize() {
+      int size = memoizedSerializedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < records_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, records_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSerializedSize = size;
+      return size;
+    }
+
+    private static final long serialVersionUID = 0L;
+    @java.lang.Override
+    protected java.lang.Object writeReplace()
+        throws java.io.ObjectStreamException {
+      return super.writeReplace();
+    }
+
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return PARSER.parseDelimitedFrom(input);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return PARSER.parseDelimitedFrom(input, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() { return Builder.create(); }
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder(com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest prototype) {
+      return newBuilder().mergeFrom(prototype);
+    }
+    public Builder toBuilder() { return newBuilder(this); }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code PutBinaryRecordsRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:PutBinaryRecordsRequest)
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutBinaryRecordsRequest_descriptor;
+      }
+
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutBinaryRecordsRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest.Builder.class);
+      }
+
+      // Construct using com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest.newBuilder()
+      private Builder() {
+        maybeForceBuilderInitialization();
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders) {
+          getRecordsFieldBuilder();
+        }
+      }
+      private static Builder create() {
+        return new Builder();
+      }
+
+      public Builder clear() {
+        super.clear();
+        if (recordsBuilder_ == null) {
+          records_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+        } else {
+          recordsBuilder_.clear();
+        }
+        return this;
+      }
+
+      public Builder clone() {
+        return create().mergeFrom(buildPartial());
+      }
+
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_PutBinaryRecordsRequest_descriptor;
+      }
+
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest getDefaultInstanceForType() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest.getDefaultInstance();
+      }
+
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest build() {
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest buildPartial() {
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest result = new com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest(this);
+        int from_bitField0_ = bitField0_;
+        if (recordsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) == 0x00000001)) {
+            records_ = java.util.Collections.unmodifiableList(records_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.records_ = records_;
+        } else {
+          result.records_ = recordsBuilder_.build();
+        }
+        onBuilt();
+        return result;
+      }
+
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest) {
+          return mergeFrom((com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest other) {
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest.getDefaultInstance()) return this;
+        if (recordsBuilder_ == null) {
+          if (!other.records_.isEmpty()) {
+            if (records_.isEmpty()) {
+              records_ = other.records_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureRecordsIsMutable();
+              records_.addAll(other.records_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.records_.isEmpty()) {
+            if (recordsBuilder_.isEmpty()) {
+              recordsBuilder_.dispose();
+              recordsBuilder_ = null;
+              records_ = other.records_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              recordsBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   getRecordsFieldBuilder() : null;
+            } else {
+              recordsBuilder_.addAllMessages(other.records_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        return this;
+      }
+
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest parsedMessage = null;
+        try {
+          parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          parsedMessage = (com.aliyun.datahub.client.model.protobuf.DatahubProtos.PutBinaryRecordsRequest) e.getUnfinishedMessage();
+          throw e;
+        } finally {
+          if (parsedMessage != null) {
+            mergeFrom(parsedMessage);
+          }
+        }
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> records_ =
+        java.util.Collections.emptyList();
+      private void ensureRecordsIsMutable() {
+        if (!((bitField0_ & 0x00000001) == 0x00000001)) {
+          records_ = new java.util.ArrayList<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry>(records_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder> recordsBuilder_;
+
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> getRecordsList() {
+        if (recordsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(records_);
+        } else {
+          return recordsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public int getRecordsCount() {
+        if (recordsBuilder_ == null) {
+          return records_.size();
+        } else {
+          return recordsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry getRecords(int index) {
+        if (recordsBuilder_ == null) {
+          return records_.get(index);
+        } else {
+          return recordsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public Builder setRecords(
+          int index, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry value) {
+        if (recordsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRecordsIsMutable();
+          records_.set(index, value);
+          onChanged();
+        } else {
+          recordsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public Builder setRecords(
+          int index, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder builderForValue) {
+        if (recordsBuilder_ == null) {
+          ensureRecordsIsMutable();
+          records_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          recordsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public Builder addRecords(com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry value) {
+        if (recordsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRecordsIsMutable();
+          records_.add(value);
+          onChanged();
+        } else {
+          recordsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public Builder addRecords(
+          int index, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry value) {
+        if (recordsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRecordsIsMutable();
+          records_.add(index, value);
+          onChanged();
+        } else {
+          recordsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public Builder addRecords(
+          com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder builderForValue) {
+        if (recordsBuilder_ == null) {
+          ensureRecordsIsMutable();
+          records_.add(builderForValue.build());
+          onChanged();
+        } else {
+          recordsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public Builder addRecords(
+          int index, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder builderForValue) {
+        if (recordsBuilder_ == null) {
+          ensureRecordsIsMutable();
+          records_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          recordsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public Builder addAllRecords(
+          java.lang.Iterable<? extends com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> values) {
+        if (recordsBuilder_ == null) {
+          ensureRecordsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, records_);
+          onChanged();
+        } else {
+          recordsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public Builder clearRecords() {
+        if (recordsBuilder_ == null) {
+          records_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          recordsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public Builder removeRecords(int index) {
+        if (recordsBuilder_ == null) {
+          ensureRecordsIsMutable();
+          records_.remove(index);
+          onChanged();
+        } else {
+          recordsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder getRecordsBuilder(
+          int index) {
+        return getRecordsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder getRecordsOrBuilder(
+          int index) {
+        if (recordsBuilder_ == null) {
+          return records_.get(index);  } else {
+          return recordsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public java.util.List<? extends com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder> 
+           getRecordsOrBuilderList() {
+        if (recordsBuilder_ != null) {
+          return recordsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(records_);
+        }
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder addRecordsBuilder() {
+        return getRecordsFieldBuilder().addBuilder(
+            com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder addRecordsBuilder(
+          int index) {
+        return getRecordsFieldBuilder().addBuilder(
+            index, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 1;</code>
+       */
+      public java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder> 
+           getRecordsBuilderList() {
+        return getRecordsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder> 
+          getRecordsFieldBuilder() {
+        if (recordsBuilder_ == null) {
+          recordsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder>(
+                  records_,
+                  ((bitField0_ & 0x00000001) == 0x00000001),
+                  getParentForChildren(),
+                  isClean());
+          records_ = null;
+        }
+        return recordsBuilder_;
+      }
+
+      // @@protoc_insertion_point(builder_scope:PutBinaryRecordsRequest)
+    }
+
+    static {
+      defaultInstance = new PutBinaryRecordsRequest(true);
+      defaultInstance.initFields();
+    }
+
+    // @@protoc_insertion_point(class_scope:PutBinaryRecordsRequest)
+  }
+
+  public interface GetBinaryRecordsResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GetBinaryRecordsResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>required string next_cursor = 1;</code>
+     */
+    boolean hasNextCursor();
+    /**
+     * <code>required string next_cursor = 1;</code>
+     */
+    java.lang.String getNextCursor();
+    /**
+     * <code>required string next_cursor = 1;</code>
+     */
+    com.google.protobuf.ByteString
+        getNextCursorBytes();
+
+    /**
+     * <code>required int32 record_count = 2;</code>
+     */
+    boolean hasRecordCount();
+    /**
+     * <code>required int32 record_count = 2;</code>
+     */
+    int getRecordCount();
+
+    /**
+     * <code>optional int64 start_sequence = 3;</code>
+     */
+    boolean hasStartSequence();
+    /**
+     * <code>optional int64 start_sequence = 3;</code>
+     */
+    long getStartSequence();
+
+    /**
+     * <code>repeated .BinaryRecordEntry records = 4;</code>
+     */
+    java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> 
+        getRecordsList();
+    /**
+     * <code>repeated .BinaryRecordEntry records = 4;</code>
+     */
+    com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry getRecords(int index);
+    /**
+     * <code>repeated .BinaryRecordEntry records = 4;</code>
+     */
+    int getRecordsCount();
+    /**
+     * <code>repeated .BinaryRecordEntry records = 4;</code>
+     */
+    java.util.List<? extends com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder> 
+        getRecordsOrBuilderList();
+    /**
+     * <code>repeated .BinaryRecordEntry records = 4;</code>
+     */
+    com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder getRecordsOrBuilder(
+        int index);
+
+    /**
+     * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+     */
+    boolean hasLatestSequence();
+    /**
+     * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+     */
+    long getLatestSequence();
+
+    /**
+     * <code>optional int64 latest_time = 6 [default = -1];</code>
+     */
+    boolean hasLatestTime();
+    /**
+     * <code>optional int64 latest_time = 6 [default = -1];</code>
+     */
+    long getLatestTime();
+  }
+  /**
+   * Protobuf type {@code GetBinaryRecordsResponse}
+   */
+  public static final class GetBinaryRecordsResponse extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GetBinaryRecordsResponse)
+      GetBinaryRecordsResponseOrBuilder {
+    // Use GetBinaryRecordsResponse.newBuilder() to construct.
+    private GetBinaryRecordsResponse(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+      this.unknownFields = builder.getUnknownFields();
+    }
+    private GetBinaryRecordsResponse(boolean noInit) { this.unknownFields = com.google.protobuf.UnknownFieldSet.getDefaultInstance(); }
+
+    private static final GetBinaryRecordsResponse defaultInstance;
+    public static GetBinaryRecordsResponse getDefaultInstance() {
+      return defaultInstance;
+    }
+
+    public GetBinaryRecordsResponse getDefaultInstanceForType() {
+      return defaultInstance;
+    }
+
+    private final com.google.protobuf.UnknownFieldSet unknownFields;
+    @java.lang.Override
+    public final com.google.protobuf.UnknownFieldSet
+        getUnknownFields() {
+      return this.unknownFields;
+    }
+    private GetBinaryRecordsResponse(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      initFields();
+      int mutable_bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields =
+          com.google.protobuf.UnknownFieldSet.newBuilder();
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            default: {
+              if (!parseUnknownField(input, unknownFields,
+                                     extensionRegistry, tag)) {
+                done = true;
+              }
+              break;
+            }
+            case 10: {
+              com.google.protobuf.ByteString bs = input.readBytes();
+              bitField0_ |= 0x00000001;
+              nextCursor_ = bs;
+              break;
+            }
+            case 16: {
+              bitField0_ |= 0x00000002;
+              recordCount_ = input.readInt32();
+              break;
+            }
+            case 24: {
+              bitField0_ |= 0x00000004;
+              startSequence_ = input.readInt64();
+              break;
+            }
+            case 34: {
+              if (!((mutable_bitField0_ & 0x00000008) == 0x00000008)) {
+                records_ = new java.util.ArrayList<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry>();
+                mutable_bitField0_ |= 0x00000008;
+              }
+              records_.add(input.readMessage(com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.PARSER, extensionRegistry));
+              break;
+            }
+            case 40: {
+              bitField0_ |= 0x00000008;
+              latestSequence_ = input.readInt64();
+              break;
+            }
+            case 48: {
+              bitField0_ |= 0x00000010;
+              latestTime_ = input.readInt64();
+              break;
+            }
+          }
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(this);
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(
+            e.getMessage()).setUnfinishedMessage(this);
+      } finally {
+        if (((mutable_bitField0_ & 0x00000008) == 0x00000008)) {
+          records_ = java.util.Collections.unmodifiableList(records_);
+        }
+        this.unknownFields = unknownFields.build();
+        makeExtensionsImmutable();
+      }
+    }
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetBinaryRecordsResponse_descriptor;
+    }
+
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetBinaryRecordsResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse.Builder.class);
+    }
+
+    public static com.google.protobuf.Parser<GetBinaryRecordsResponse> PARSER =
+        new com.google.protobuf.AbstractParser<GetBinaryRecordsResponse>() {
+      public GetBinaryRecordsResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return new GetBinaryRecordsResponse(input, extensionRegistry);
+      }
+    };
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetBinaryRecordsResponse> getParserForType() {
+      return PARSER;
+    }
+
+    private int bitField0_;
+    public static final int NEXT_CURSOR_FIELD_NUMBER = 1;
+    private java.lang.Object nextCursor_;
+    /**
+     * <code>required string next_cursor = 1;</code>
+     */
+    public boolean hasNextCursor() {
+      return ((bitField0_ & 0x00000001) == 0x00000001);
+    }
+    /**
+     * <code>required string next_cursor = 1;</code>
+     */
+    public java.lang.String getNextCursor() {
+      java.lang.Object ref = nextCursor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        if (bs.isValidUtf8()) {
+          nextCursor_ = s;
+        }
+        return s;
+      }
+    }
+    /**
+     * <code>required string next_cursor = 1;</code>
+     */
+    public com.google.protobuf.ByteString
+        getNextCursorBytes() {
+      java.lang.Object ref = nextCursor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        nextCursor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RECORD_COUNT_FIELD_NUMBER = 2;
+    private int recordCount_;
+    /**
+     * <code>required int32 record_count = 2;</code>
+     */
+    public boolean hasRecordCount() {
+      return ((bitField0_ & 0x00000002) == 0x00000002);
+    }
+    /**
+     * <code>required int32 record_count = 2;</code>
+     */
+    public int getRecordCount() {
+      return recordCount_;
+    }
+
+    public static final int START_SEQUENCE_FIELD_NUMBER = 3;
+    private long startSequence_;
+    /**
+     * <code>optional int64 start_sequence = 3;</code>
+     */
+    public boolean hasStartSequence() {
+      return ((bitField0_ & 0x00000004) == 0x00000004);
+    }
+    /**
+     * <code>optional int64 start_sequence = 3;</code>
+     */
+    public long getStartSequence() {
+      return startSequence_;
+    }
+
+    public static final int RECORDS_FIELD_NUMBER = 4;
+    private java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> records_;
+    /**
+     * <code>repeated .BinaryRecordEntry records = 4;</code>
+     */
+    public java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> getRecordsList() {
+      return records_;
+    }
+    /**
+     * <code>repeated .BinaryRecordEntry records = 4;</code>
+     */
+    public java.util.List<? extends com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder> 
+        getRecordsOrBuilderList() {
+      return records_;
+    }
+    /**
+     * <code>repeated .BinaryRecordEntry records = 4;</code>
+     */
+    public int getRecordsCount() {
+      return records_.size();
+    }
+    /**
+     * <code>repeated .BinaryRecordEntry records = 4;</code>
+     */
+    public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry getRecords(int index) {
+      return records_.get(index);
+    }
+    /**
+     * <code>repeated .BinaryRecordEntry records = 4;</code>
+     */
+    public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder getRecordsOrBuilder(
+        int index) {
+      return records_.get(index);
+    }
+
+    public static final int LATEST_SEQUENCE_FIELD_NUMBER = 5;
+    private long latestSequence_;
+    /**
+     * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+     */
+    public boolean hasLatestSequence() {
+      return ((bitField0_ & 0x00000008) == 0x00000008);
+    }
+    /**
+     * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+     */
+    public long getLatestSequence() {
+      return latestSequence_;
+    }
+
+    public static final int LATEST_TIME_FIELD_NUMBER = 6;
+    private long latestTime_;
+    /**
+     * <code>optional int64 latest_time = 6 [default = -1];</code>
+     */
+    public boolean hasLatestTime() {
+      return ((bitField0_ & 0x00000010) == 0x00000010);
+    }
+    /**
+     * <code>optional int64 latest_time = 6 [default = -1];</code>
+     */
+    public long getLatestTime() {
+      return latestTime_;
+    }
+
+    private void initFields() {
+      nextCursor_ = "";
+      recordCount_ = 0;
+      startSequence_ = 0L;
+      records_ = java.util.Collections.emptyList();
+      latestSequence_ = -1L;
+      latestTime_ = -1L;
+    }
+    private byte memoizedIsInitialized = -1;
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      if (!hasNextCursor()) {
+        memoizedIsInitialized = 0;
+        return false;
+      }
+      if (!hasRecordCount()) {
+        memoizedIsInitialized = 0;
+        return false;
+      }
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      getSerializedSize();
+      if (((bitField0_ & 0x00000001) == 0x00000001)) {
+        output.writeBytes(1, getNextCursorBytes());
+      }
+      if (((bitField0_ & 0x00000002) == 0x00000002)) {
+        output.writeInt32(2, recordCount_);
+      }
+      if (((bitField0_ & 0x00000004) == 0x00000004)) {
+        output.writeInt64(3, startSequence_);
+      }
+      for (int i = 0; i < records_.size(); i++) {
+        output.writeMessage(4, records_.get(i));
+      }
+      if (((bitField0_ & 0x00000008) == 0x00000008)) {
+        output.writeInt64(5, latestSequence_);
+      }
+      if (((bitField0_ & 0x00000010) == 0x00000010)) {
+        output.writeInt64(6, latestTime_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    private int memoizedSerializedSize = -1;
+    public int getSerializedSize() {
+      int size = memoizedSerializedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (((bitField0_ & 0x00000001) == 0x00000001)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(1, getNextCursorBytes());
+      }
+      if (((bitField0_ & 0x00000002) == 0x00000002)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, recordCount_);
+      }
+      if (((bitField0_ & 0x00000004) == 0x00000004)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, startSequence_);
+      }
+      for (int i = 0; i < records_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, records_.get(i));
+      }
+      if (((bitField0_ & 0x00000008) == 0x00000008)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, latestSequence_);
+      }
+      if (((bitField0_ & 0x00000010) == 0x00000010)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, latestTime_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSerializedSize = size;
+      return size;
+    }
+
+    private static final long serialVersionUID = 0L;
+    @java.lang.Override
+    protected java.lang.Object writeReplace()
+        throws java.io.ObjectStreamException {
+      return super.writeReplace();
+    }
+
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return PARSER.parseDelimitedFrom(input);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return PARSER.parseDelimitedFrom(input, extensionRegistry);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input);
+    }
+    public static com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return PARSER.parseFrom(input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() { return Builder.create(); }
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder(com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse prototype) {
+      return newBuilder().mergeFrom(prototype);
+    }
+    public Builder toBuilder() { return newBuilder(this); }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GetBinaryRecordsResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GetBinaryRecordsResponse)
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetBinaryRecordsResponse_descriptor;
+      }
+
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetBinaryRecordsResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse.class, com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse.Builder.class);
+      }
+
+      // Construct using com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse.newBuilder()
+      private Builder() {
+        maybeForceBuilderInitialization();
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders) {
+          getRecordsFieldBuilder();
+        }
+      }
+      private static Builder create() {
+        return new Builder();
+      }
+
+      public Builder clear() {
+        super.clear();
+        nextCursor_ = "";
+        bitField0_ = (bitField0_ & ~0x00000001);
+        recordCount_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
+        startSequence_ = 0L;
+        bitField0_ = (bitField0_ & ~0x00000004);
+        if (recordsBuilder_ == null) {
+          records_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+        } else {
+          recordsBuilder_.clear();
+        }
+        latestSequence_ = -1L;
+        bitField0_ = (bitField0_ & ~0x00000010);
+        latestTime_ = -1L;
+        bitField0_ = (bitField0_ & ~0x00000020);
+        return this;
+      }
+
+      public Builder clone() {
+        return create().mergeFrom(buildPartial());
+      }
+
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.internal_static_GetBinaryRecordsResponse_descriptor;
+      }
+
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse getDefaultInstanceForType() {
+        return com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse.getDefaultInstance();
+      }
+
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse build() {
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse buildPartial() {
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse result = new com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse(this);
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) == 0x00000001)) {
+          to_bitField0_ |= 0x00000001;
+        }
+        result.nextCursor_ = nextCursor_;
+        if (((from_bitField0_ & 0x00000002) == 0x00000002)) {
+          to_bitField0_ |= 0x00000002;
+        }
+        result.recordCount_ = recordCount_;
+        if (((from_bitField0_ & 0x00000004) == 0x00000004)) {
+          to_bitField0_ |= 0x00000004;
+        }
+        result.startSequence_ = startSequence_;
+        if (recordsBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) == 0x00000008)) {
+            records_ = java.util.Collections.unmodifiableList(records_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.records_ = records_;
+        } else {
+          result.records_ = recordsBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000010) == 0x00000010)) {
+          to_bitField0_ |= 0x00000008;
+        }
+        result.latestSequence_ = latestSequence_;
+        if (((from_bitField0_ & 0x00000020) == 0x00000020)) {
+          to_bitField0_ |= 0x00000010;
+        }
+        result.latestTime_ = latestTime_;
+        result.bitField0_ = to_bitField0_;
+        onBuilt();
+        return result;
+      }
+
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse) {
+          return mergeFrom((com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse other) {
+        if (other == com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse.getDefaultInstance()) return this;
+        if (other.hasNextCursor()) {
+          bitField0_ |= 0x00000001;
+          nextCursor_ = other.nextCursor_;
+          onChanged();
+        }
+        if (other.hasRecordCount()) {
+          setRecordCount(other.getRecordCount());
+        }
+        if (other.hasStartSequence()) {
+          setStartSequence(other.getStartSequence());
+        }
+        if (recordsBuilder_ == null) {
+          if (!other.records_.isEmpty()) {
+            if (records_.isEmpty()) {
+              records_ = other.records_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureRecordsIsMutable();
+              records_.addAll(other.records_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.records_.isEmpty()) {
+            if (recordsBuilder_.isEmpty()) {
+              recordsBuilder_.dispose();
+              recordsBuilder_ = null;
+              records_ = other.records_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              recordsBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   getRecordsFieldBuilder() : null;
+            } else {
+              recordsBuilder_.addAllMessages(other.records_);
+            }
+          }
+        }
+        if (other.hasLatestSequence()) {
+          setLatestSequence(other.getLatestSequence());
+        }
+        if (other.hasLatestTime()) {
+          setLatestTime(other.getLatestTime());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        return this;
+      }
+
+      public final boolean isInitialized() {
+        if (!hasNextCursor()) {
+          
+          return false;
+        }
+        if (!hasRecordCount()) {
+          
+          return false;
+        }
+        return true;
+      }
+
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse parsedMessage = null;
+        try {
+          parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          parsedMessage = (com.aliyun.datahub.client.model.protobuf.DatahubProtos.GetBinaryRecordsResponse) e.getUnfinishedMessage();
+          throw e;
+        } finally {
+          if (parsedMessage != null) {
+            mergeFrom(parsedMessage);
+          }
+        }
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object nextCursor_ = "";
+      /**
+       * <code>required string next_cursor = 1;</code>
+       */
+      public boolean hasNextCursor() {
+        return ((bitField0_ & 0x00000001) == 0x00000001);
+      }
+      /**
+       * <code>required string next_cursor = 1;</code>
+       */
+      public java.lang.String getNextCursor() {
+        java.lang.Object ref = nextCursor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          if (bs.isValidUtf8()) {
+            nextCursor_ = s;
+          }
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>required string next_cursor = 1;</code>
+       */
+      public com.google.protobuf.ByteString
+          getNextCursorBytes() {
+        java.lang.Object ref = nextCursor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          nextCursor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>required string next_cursor = 1;</code>
+       */
+      public Builder setNextCursor(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  bitField0_ |= 0x00000001;
+        nextCursor_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>required string next_cursor = 1;</code>
+       */
+      public Builder clearNextCursor() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        nextCursor_ = getDefaultInstance().getNextCursor();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>required string next_cursor = 1;</code>
+       */
+      public Builder setNextCursorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  bitField0_ |= 0x00000001;
+        nextCursor_ = value;
+        onChanged();
+        return this;
+      }
+
+      private int recordCount_ ;
+      /**
+       * <code>required int32 record_count = 2;</code>
+       */
+      public boolean hasRecordCount() {
+        return ((bitField0_ & 0x00000002) == 0x00000002);
+      }
+      /**
+       * <code>required int32 record_count = 2;</code>
+       */
+      public int getRecordCount() {
+        return recordCount_;
+      }
+      /**
+       * <code>required int32 record_count = 2;</code>
+       */
+      public Builder setRecordCount(int value) {
+        bitField0_ |= 0x00000002;
+        recordCount_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>required int32 record_count = 2;</code>
+       */
+      public Builder clearRecordCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        recordCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long startSequence_ ;
+      /**
+       * <code>optional int64 start_sequence = 3;</code>
+       */
+      public boolean hasStartSequence() {
+        return ((bitField0_ & 0x00000004) == 0x00000004);
+      }
+      /**
+       * <code>optional int64 start_sequence = 3;</code>
+       */
+      public long getStartSequence() {
+        return startSequence_;
+      }
+      /**
+       * <code>optional int64 start_sequence = 3;</code>
+       */
+      public Builder setStartSequence(long value) {
+        bitField0_ |= 0x00000004;
+        startSequence_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional int64 start_sequence = 3;</code>
+       */
+      public Builder clearStartSequence() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        startSequence_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> records_ =
+        java.util.Collections.emptyList();
+      private void ensureRecordsIsMutable() {
+        if (!((bitField0_ & 0x00000008) == 0x00000008)) {
+          records_ = new java.util.ArrayList<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry>(records_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder> recordsBuilder_;
+
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> getRecordsList() {
+        if (recordsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(records_);
+        } else {
+          return recordsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public int getRecordsCount() {
+        if (recordsBuilder_ == null) {
+          return records_.size();
+        } else {
+          return recordsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry getRecords(int index) {
+        if (recordsBuilder_ == null) {
+          return records_.get(index);
+        } else {
+          return recordsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public Builder setRecords(
+          int index, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry value) {
+        if (recordsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRecordsIsMutable();
+          records_.set(index, value);
+          onChanged();
+        } else {
+          recordsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public Builder setRecords(
+          int index, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder builderForValue) {
+        if (recordsBuilder_ == null) {
+          ensureRecordsIsMutable();
+          records_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          recordsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public Builder addRecords(com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry value) {
+        if (recordsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRecordsIsMutable();
+          records_.add(value);
+          onChanged();
+        } else {
+          recordsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public Builder addRecords(
+          int index, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry value) {
+        if (recordsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRecordsIsMutable();
+          records_.add(index, value);
+          onChanged();
+        } else {
+          recordsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public Builder addRecords(
+          com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder builderForValue) {
+        if (recordsBuilder_ == null) {
+          ensureRecordsIsMutable();
+          records_.add(builderForValue.build());
+          onChanged();
+        } else {
+          recordsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public Builder addRecords(
+          int index, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder builderForValue) {
+        if (recordsBuilder_ == null) {
+          ensureRecordsIsMutable();
+          records_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          recordsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public Builder addAllRecords(
+          java.lang.Iterable<? extends com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry> values) {
+        if (recordsBuilder_ == null) {
+          ensureRecordsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, records_);
+          onChanged();
+        } else {
+          recordsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public Builder clearRecords() {
+        if (recordsBuilder_ == null) {
+          records_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          recordsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public Builder removeRecords(int index) {
+        if (recordsBuilder_ == null) {
+          ensureRecordsIsMutable();
+          records_.remove(index);
+          onChanged();
+        } else {
+          recordsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder getRecordsBuilder(
+          int index) {
+        return getRecordsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder getRecordsOrBuilder(
+          int index) {
+        if (recordsBuilder_ == null) {
+          return records_.get(index);  } else {
+          return recordsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public java.util.List<? extends com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder> 
+           getRecordsOrBuilderList() {
+        if (recordsBuilder_ != null) {
+          return recordsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(records_);
+        }
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder addRecordsBuilder() {
+        return getRecordsFieldBuilder().addBuilder(
+            com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder addRecordsBuilder(
+          int index) {
+        return getRecordsFieldBuilder().addBuilder(
+            index, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BinaryRecordEntry records = 4;</code>
+       */
+      public java.util.List<com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder> 
+           getRecordsBuilderList() {
+        return getRecordsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder> 
+          getRecordsFieldBuilder() {
+        if (recordsBuilder_ == null) {
+          recordsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntry.Builder, com.aliyun.datahub.client.model.protobuf.DatahubProtos.BinaryRecordEntryOrBuilder>(
+                  records_,
+                  ((bitField0_ & 0x00000008) == 0x00000008),
+                  getParentForChildren(),
+                  isClean());
+          records_ = null;
+        }
+        return recordsBuilder_;
+      }
+
+      private long latestSequence_ = -1L;
+      /**
+       * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+       */
+      public boolean hasLatestSequence() {
+        return ((bitField0_ & 0x00000010) == 0x00000010);
+      }
+      /**
+       * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+       */
+      public long getLatestSequence() {
+        return latestSequence_;
+      }
+      /**
+       * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+       */
+      public Builder setLatestSequence(long value) {
+        bitField0_ |= 0x00000010;
+        latestSequence_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional int64 latest_sequence = 5 [default = -1];</code>
+       */
+      public Builder clearLatestSequence() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        latestSequence_ = -1L;
+        onChanged();
+        return this;
+      }
+
+      private long latestTime_ = -1L;
+      /**
+       * <code>optional int64 latest_time = 6 [default = -1];</code>
+       */
+      public boolean hasLatestTime() {
+        return ((bitField0_ & 0x00000020) == 0x00000020);
+      }
+      /**
+       * <code>optional int64 latest_time = 6 [default = -1];</code>
+       */
+      public long getLatestTime() {
+        return latestTime_;
+      }
+      /**
+       * <code>optional int64 latest_time = 6 [default = -1];</code>
+       */
+      public Builder setLatestTime(long value) {
+        bitField0_ |= 0x00000020;
+        latestTime_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional int64 latest_time = 6 [default = -1];</code>
+       */
+      public Builder clearLatestTime() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        latestTime_ = -1L;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GetBinaryRecordsResponse)
+    }
+
+    static {
+      defaultInstance = new GetBinaryRecordsResponse(true);
+      defaultInstance.initFields();
+    }
+
+    // @@protoc_insertion_point(class_scope:GetBinaryRecordsResponse)
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
@@ -7887,6 +11066,21 @@ public final class DatahubProtos {
   private static
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_GetRecordsResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_BinaryRecordEntry_descriptor;
+  private static
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_BinaryRecordEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_PutBinaryRecordsRequest_descriptor;
+  private static
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_PutBinaryRecordsRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GetBinaryRecordsResponse_descriptor;
+  private static
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GetBinaryRecordsResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -7900,23 +11094,35 @@ public final class DatahubProtos {
       "(\t\022\r\n\005value\030\002 \002(\t\"\032\n\tFieldData\022\r\n\005value\030" +
       "\001 \001(\014\"3\n\020RecordAttributes\022\037\n\nattributes\030" +
       "\001 \003(\0132\013.StringPair\"&\n\nRecordData\022\030\n\004data" +
-      "\030\001 \003(\0132\n.FieldData\"\326\001\n\013RecordEntry\022\020\n\010sh" +
+      "\030\001 \003(\0132\n.FieldData\"\352\001\n\013RecordEntry\022\020\n\010sh" +
       "ard_id\030\001 \001(\t\022\020\n\010hash_key\030\002 \001(\t\022\025\n\rpartit" +
       "ion_key\030\003 \001(\t\022\016\n\006cursor\030\004 \001(\t\022\023\n\013next_cu" +
       "rsor\030\005 \001(\t\022\020\n\010sequence\030\006 \001(\003\022\023\n\013system_t" +
       "ime\030\007 \001(\003\022%\n\nattributes\030\010 \001(\0132\021.RecordAt" +
-      "tributes\022\031\n\004data\030\t \002(\0132\013.RecordData\"2\n\021P",
-      "utRecordsRequest\022\035\n\007records\030\001 \003(\0132\014.Reco" +
-      "rdEntry\"H\n\014FailedRecord\022\r\n\005index\030\001 \002(\005\022\022" +
-      "\n\nerror_code\030\002 \001(\t\022\025\n\rerror_message\030\003 \001(" +
-      "\t\"Q\n\022PutRecordsResponse\022\024\n\014failed_count\030" +
-      "\001 \001(\005\022%\n\016failed_records\030\002 \003(\0132\r.FailedRe" +
-      "cord\"5\n\021GetRecordsRequest\022\016\n\006cursor\030\001 \002(" +
-      "\t\022\020\n\005limit\030\002 \001(\005:\0011\"v\n\022GetRecordsRespons" +
-      "e\022\023\n\013next_cursor\030\001 \002(\t\022\024\n\014record_count\030\002" +
-      " \002(\005\022\026\n\016start_sequence\030\003 \001(\003\022\035\n\007records\030" +
-      "\004 \003(\0132\014.RecordEntryB9\n(com.aliyun.datahu",
-      "b.client.model.protobufB\rDatahubProtos"
+      "tributes\022\031\n\004data\030\t \002(\0132\013.RecordData\022\022\n\006s",
+      "erial\030\n \001(\003:\002-1\"2\n\021PutRecordsRequest\022\035\n\007" +
+      "records\030\001 \003(\0132\014.RecordEntry\"H\n\014FailedRec" +
+      "ord\022\r\n\005index\030\001 \002(\005\022\022\n\nerror_code\030\002 \001(\t\022\025" +
+      "\n\rerror_message\030\003 \001(\t\"Q\n\022PutRecordsRespo" +
+      "nse\022\024\n\014failed_count\030\001 \001(\005\022%\n\016failed_reco" +
+      "rds\030\002 \003(\0132\r.FailedRecord\"E\n\021GetRecordsRe" +
+      "quest\022\016\n\006cursor\030\001 \002(\t\022\020\n\005limit\030\002 \001(\005:\0011\022" +
+      "\016\n\006filter\030\003 \001(\t\"\254\001\n\022GetRecordsResponse\022\023" +
+      "\n\013next_cursor\030\001 \002(\t\022\024\n\014record_count\030\002 \002(" +
+      "\005\022\026\n\016start_sequence\030\003 \001(\003\022\035\n\007records\030\004 \003",
+      "(\0132\014.RecordEntry\022\033\n\017latest_sequence\030\005 \001(" +
+      "\003:\002-1\022\027\n\013latest_time\030\006 \001(\003:\002-1\"\200\001\n\021Binar" +
+      "yRecordEntry\022\016\n\006cursor\030\001 \001(\t\022\023\n\013next_cur" +
+      "sor\030\002 \001(\t\022\020\n\010sequence\030\003 \001(\003\022\023\n\013system_ti" +
+      "me\030\004 \001(\003\022\021\n\006serial\030\005 \001(\r:\0010\022\014\n\004data\030\006 \001(" +
+      "\014\">\n\027PutBinaryRecordsRequest\022#\n\007records\030" +
+      "\001 \003(\0132\022.BinaryRecordEntry\"\270\001\n\030GetBinaryR" +
+      "ecordsResponse\022\023\n\013next_cursor\030\001 \002(\t\022\024\n\014r" +
+      "ecord_count\030\002 \002(\005\022\026\n\016start_sequence\030\003 \001(" +
+      "\003\022#\n\007records\030\004 \003(\0132\022.BinaryRecordEntry\022\033",
+      "\n\017latest_sequence\030\005 \001(\003:\002-1\022\027\n\013latest_ti" +
+      "me\030\006 \001(\003:\002-1B9\n(com.aliyun.datahub.clien" +
+      "t.model.protobufB\rDatahubProtos"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
@@ -7959,7 +11165,7 @@ public final class DatahubProtos {
     internal_static_RecordEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RecordEntry_descriptor,
-        new java.lang.String[] { "ShardId", "HashKey", "PartitionKey", "Cursor", "NextCursor", "Sequence", "SystemTime", "Attributes", "Data", });
+        new java.lang.String[] { "ShardId", "HashKey", "PartitionKey", "Cursor", "NextCursor", "Sequence", "SystemTime", "Attributes", "Data", "Serial", });
     internal_static_PutRecordsRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_PutRecordsRequest_fieldAccessorTable = new
@@ -7983,13 +11189,31 @@ public final class DatahubProtos {
     internal_static_GetRecordsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetRecordsRequest_descriptor,
-        new java.lang.String[] { "Cursor", "Limit", });
+        new java.lang.String[] { "Cursor", "Limit", "Filter", });
     internal_static_GetRecordsResponse_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_GetRecordsResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetRecordsResponse_descriptor,
-        new java.lang.String[] { "NextCursor", "RecordCount", "StartSequence", "Records", });
+        new java.lang.String[] { "NextCursor", "RecordCount", "StartSequence", "Records", "LatestSequence", "LatestTime", });
+    internal_static_BinaryRecordEntry_descriptor =
+      getDescriptor().getMessageTypes().get(10);
+    internal_static_BinaryRecordEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_BinaryRecordEntry_descriptor,
+        new java.lang.String[] { "Cursor", "NextCursor", "Sequence", "SystemTime", "Serial", "Data", });
+    internal_static_PutBinaryRecordsRequest_descriptor =
+      getDescriptor().getMessageTypes().get(11);
+    internal_static_PutBinaryRecordsRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_PutBinaryRecordsRequest_descriptor,
+        new java.lang.String[] { "Records", });
+    internal_static_GetBinaryRecordsResponse_descriptor =
+      getDescriptor().getMessageTypes().get(12);
+    internal_static_GetBinaryRecordsResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GetBinaryRecordsResponse_descriptor,
+        new java.lang.String[] { "NextCursor", "RecordCount", "StartSequence", "Records", "LatestSequence", "LatestTime", });
   }
 
   // @@protoc_insertion_point(outer_class_scope)

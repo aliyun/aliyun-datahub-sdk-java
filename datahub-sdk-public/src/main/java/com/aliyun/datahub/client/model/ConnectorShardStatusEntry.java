@@ -30,6 +30,12 @@ public class ConnectorShardStatusEntry {
     @JsonProperty("DiscardCount")
     private long discardCount;
 
+    @JsonProperty("DoneTime")
+    private long doneTime;
+
+    @JsonProperty("WorkerAddress")
+    private String workerAddress;
+
     @Deprecated
     public long getStartSequence() {
         return startSequence;
@@ -96,5 +102,21 @@ public class ConnectorShardStatusEntry {
 
     public void setDiscardCount(long discardCount) {
         this.discardCount = discardCount;
+    }
+
+    public long getDoneTime() {
+        return doneTime;
+    }
+
+    public void setDoneTime(long doneTime) {
+        this.doneTime = doneTime;
+    }
+
+    public String getWorkerAddress() {
+        return workerAddress;
+    }
+
+    public void setWorkerAddress(String workerAddress) {
+        this.workerAddress = workerAddress;
     }
 }

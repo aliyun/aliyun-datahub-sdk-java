@@ -1,27 +1,27 @@
 package com.aliyun.datahub.client.auth;
 
 import com.aliyun.datahub.client.common.DatahubConstant;
+import com.aliyun.datahub.client.common.HttpHeaders;
+import com.aliyun.datahub.client.util.ClientUtils;
 import okhttp3.Request;
 import org.apache.commons.lang3.StringUtils;
-import org.apache.http.HttpHeaders;
 
 import java.util.Objects;
 
 /**
  * Use AliyunAccount to provide essential user's information, such as accessId and accessKey.
  * <br>
- * You can get access information from 'http://www.aliyun.com'
+ * You can get access information from <a href="http://www.aliyun.com">http://www.aliyun.com</a>
  */
 public class AliyunAccount implements Account {
     private String accessId;
     private String accessKey;
     private String securityToken;
     private AuthSigner signer;
+    private final String primaryKey;
 
     public AliyunAccount(String accessId, String accessKey) {
-        this.accessId = accessId;
-        this.accessKey = accessKey;
-        this.signer = new AliyunAuthSigner(accessId, accessKey);
+        this(accessId, accessKey, null);
     }
 
     public AliyunAccount(String accessId, String accessKey, String securityToken) {
@@ -29,6 +29,19 @@ public class AliyunAccount implements Account {
         this.accessKey = accessKey;
         this.securityToken = securityToken;
         this.signer = new AliyunAuthSigner(accessId, accessKey);
+        this.primaryKey = accessId + ":" + ClientUtils.genCredentialFingerprint(accessKey, securityToken);
+    }
+
+    public String getAccessId() {
+        return accessId;
+    }
+
+    public String getAccessKey() {
+        return accessKey;
+    }
+
+    public String getSecurityToken() {
+        return securityToken;
     }
 
     @Override
@@ -46,6 +59,11 @@ public class AliyunAccount implements Account {
 
     private boolean isNeedAuth() {
         return !StringUtils.isEmpty(accessId) && !StringUtils.isEmpty(accessKey);
+    }
+
+    @Override
+    public String getPrimaryKey() {
+        return this.primaryKey;
     }
 
     @Override

@@ -1,9 +1,8 @@
 package com.aliyun.datahub.client.auth;
 
 import com.aliyun.datahub.client.common.DatahubConstant;
-import org.apache.commons.codec.binary.Base64;
+import com.aliyun.datahub.client.common.HttpHeaders;
 import org.apache.commons.lang3.StringUtils;
-import org.apache.http.HttpHeaders;
 
 import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;
@@ -35,7 +34,7 @@ public abstract class Authorization {
             SecretKeySpec signingKey = new SecretKeySpec(accessKey.getBytes(), DEFAULT_HASH);
             Mac mac = Mac.getInstance(DEFAULT_HASH);
             mac.init(signingKey);
-            return Base64.encodeBase64String(
+            return Base64.getEncoder().encodeToString(
                     mac.doFinal(canonicalRequest.getBytes(DEFAULT_ENCODING))
             ).trim();
         } catch (Exception e) {
@@ -44,7 +43,7 @@ public abstract class Authorization {
     }
 
     static private String getCanonicalHeaders(Map<String, String> headers) {
-        StringBuilder sb = new StringBuilder("");
+        StringBuilder sb = new StringBuilder();
         Iterator<Map.Entry<String, String>> pairs = headers.entrySet().iterator();
         while (pairs.hasNext()) {
             Map.Entry<String, String> pair = pairs.next();
@@ -92,7 +91,7 @@ public abstract class Authorization {
 //    }
 
     static private SortedMap<String,String> getSortedHeadersToSign(Map<String, List<String>> headers) {
-        SortedMap<String, String> sortedHeaders = new TreeMap<String, String>();
+        SortedMap<String, String> sortedHeaders = new TreeMap<>();
 
         for (Map.Entry<String, List<String>> entry : headers.entrySet()) {
             String lowerKey = entry.getKey().toLowerCase();

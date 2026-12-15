@@ -1,10 +1,11 @@
 package com.aliyun.datahub.client.impl.request;
 
+import com.aliyun.datahub.client.model.ConnectorConfig;
 import com.aliyun.datahub.client.model.ConnectorType;
-import com.aliyun.datahub.client.model.SinkConfig;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 import java.util.List;
+import java.util.Map;
 
 public class CreateConnectorRequest extends BaseRequest {
     @JsonProperty("Type")
@@ -16,8 +17,14 @@ public class CreateConnectorRequest extends BaseRequest {
     @JsonProperty("ColumnFields")
     private List<String> columnFields;
 
+    @JsonProperty("ColumnNameMap")
+    private Map<String, String> columnNameMap;
+
     @JsonProperty("Config")
-    private SinkConfig config;
+    private ConnectorConfig config;
+
+    @JsonProperty("ClusterAddress")
+    private String clusterAddress;
 
     public CreateConnectorRequest() {
         setAction("Create");
@@ -50,12 +57,30 @@ public class CreateConnectorRequest extends BaseRequest {
         return this;
     }
 
-    public SinkConfig getConfig() {
+    public ConnectorConfig getConfig() {
         return config;
     }
 
-    public CreateConnectorRequest setConfig(SinkConfig config) {
+    public CreateConnectorRequest setConfig(ConnectorConfig config) {
         this.config = config;
+        return this;
+    }
+
+    public Map<String, String> getColumnNameMap() {
+        return columnNameMap;
+    }
+
+    public CreateConnectorRequest setColumnNameMap(Map<String, String> columnNameMap) {
+        this.columnNameMap = columnNameMap;
+        return this;
+    }
+
+    public String getClusterAddress() {
+        return clusterAddress;
+    }
+
+    public CreateConnectorRequest setClusterAddress(String clusterAddress) {
+        this.clusterAddress = clusterAddress;
         return this;
     }
 }

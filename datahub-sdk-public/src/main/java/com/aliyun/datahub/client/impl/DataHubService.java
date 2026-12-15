@@ -2,17 +2,22 @@ package com.aliyun.datahub.client.impl;
 
 import com.aliyun.datahub.client.common.DatahubConstant;
 import com.aliyun.datahub.client.impl.request.*;
+import com.aliyun.datahub.client.impl.request.protobuf.GetBatchRecordsRequestPB;
 import com.aliyun.datahub.client.impl.request.protobuf.GetRecordsRequestPB;
+import com.aliyun.datahub.client.impl.request.protobuf.PutBatchRecordsRequestPB;
 import com.aliyun.datahub.client.impl.request.protobuf.PutRecordsRequestPB;
 import com.aliyun.datahub.client.model.*;
+import com.aliyun.datahub.client.model.protobuf.GetBatchRecordsResultPB;
 import com.aliyun.datahub.client.model.protobuf.GetRecordsResultPB;
 import com.aliyun.datahub.client.model.protobuf.PutRecordsResultPB;
 import retrofit2.Call;
 import retrofit2.http.*;
 
+import java.util.Map;
+
 public interface DataHubService {
     @GET("projects")
-    Call<ListProjectResult> listProject();
+    Call<ListProjectResult> listProject(@Query("filter") String filter);
 
     @GET("projects/{projectName}")
     Call<GetProjectResult> getProject(@Path("projectName") String projectName);
@@ -22,6 +27,9 @@ public interface DataHubService {
 
     @PUT("projects/{projectName}")
     Call<UpdateProjectResult> updateProject(@Path("projectName") String projectName, @Body UpdateProjectRequest request);
+
+    @PUT("projects/{projectName}")
+    Call<UpdateProjectVpcWhitelistResult> updateProject(@Path("projectName") String projectName, @Body UpdateProjectVpcWhiteListRequest request);
 
     @DELETE("projects/{projectName}")
     Call<DeleteProjectResult> deleteProject(@Path("projectName") String projectName);
@@ -41,7 +49,7 @@ public interface DataHubService {
     Call<DeleteTopicResult> deleteTopic(@Path("projectName") String projectName, @Path("topicName") String topicName);
 
     @GET("projects/{projectName}/topics")
-    Call<ListTopicResult> listTopic(@Path("projectName") String projectName);
+    Call<ListTopicResult> listTopic(@Path("projectName") String projectName, @Query("filter") String filter);
 
     @GET("projects/{projectName}/topics/{topicName}/shards")
     Call<ListShardResult> listShard(@Path("projectName") String projectName, @Path("topicName") String topicName);
@@ -54,14 +62,14 @@ public interface DataHubService {
     Call<MergeShardResult> mergeShard(@Path("projectName") String projectName, @Path("topicName") String topicName,
                                       @Body MergeShardRequest request);
 
+    @POST("projects/{projectName}/topics/{topicName}/shards")
+    Call<ExtendShardResult> extendShard(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                        @Body ExtendShardRequest request);
+
     @POST("projects/{projectName}/topics/{topicName}/shards/{shardId}")
     Call<GetCursorResult> getCursor(@Path("projectName") String projectName, @Path("topicName") String topicName,
                                     @Path("shardId") String shardId,
                                     @Body GetCursorRequest request);
-
-    @POST("projects/{projectName}/topics/{topicName}/shards")
-    Call<PutRecordsResult> putRecords(@Path("projectName") String projectName, @Path("topicName") String topicName,
-                                      @Body PutRecordsRequest request);
 
     @POST("projects/{projectName}/topics/{topicName}/shards")
     @Headers(DatahubConstant.X_DATAHUB_REQUEST_ACTION + ":pub")
@@ -74,13 +82,19 @@ public interface DataHubService {
                                                       @Path("shardId") String shardId, @Body PutRecordsRequestPB request);
 
     @POST("projects/{projectName}/topics/{topicName}/shards/{shardId}")
-    Call<GetRecordsResult> getRecords(@Path("projectName") String projectName, @Path("topicName") String topicName,
-                                      @Path("shardId") String shardId, @Body GetRecordsRequest request);
+    @Headers(DatahubConstant.X_DATAHUB_REQUEST_ACTION + ":pub")
+    Call<PutRecordsByShardResult> putBatchRecordsByShard(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                         @Path("shardId") String shardId, @Body PutBatchRecordsRequestPB request);
 
     @POST("projects/{projectName}/topics/{topicName}/shards/{shardId}")
     @Headers(DatahubConstant.X_DATAHUB_REQUEST_ACTION + ":sub")
     Call<GetRecordsResultPB> getPBRecords(@Path("projectName") String projectName, @Path("topicName") String topicName,
-                                        @Path("shardId") String shardId, @Body GetRecordsRequestPB request);
+                                          @Path("shardId") String shardId, @Body GetRecordsRequestPB request);
+
+    @POST("projects/{projectName}/topics/{topicName}/shards/{shardId}")
+    @Headers(DatahubConstant.X_DATAHUB_REQUEST_ACTION + ":sub")
+    Call<GetBatchRecordsResultPB> getBatchRecords(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                  @Path("shardId") String shardId, @Body GetBatchRecordsRequestPB request);
 
     @POST("projects/{projectName}/topics/{topicName}")
     Call<AppendFieldResult> appendField(@Path("projectName") String projectName, @Path("topicName") String topicName,
@@ -91,7 +105,7 @@ public interface DataHubService {
                                           @Path("shardId") String shardId,
                                           @Body GetMeterInfoRequest request);
 
-    @GET("projects/{projectName}/topics/{topicName}/connectors")
+    @GET("projects/{projectName}/topics/{topicName}/connectors?mode=id")
     Call<ListConnectorResult> listConnector(@Path("projectName") String projectName, @Path("topicName") String topicName);
 
     @POST("projects/{projectName}/topics/{topicName}/connectors/{connectorType}")
@@ -145,7 +159,7 @@ public interface DataHubService {
 
     @GET("projects/{projectName}/topics/{topicName}/subscriptions/{subId}")
     Call<GetSubscriptionResult> getSubscription(@Path("projectName") String projectName, @Path("topicName") String topicName,
-                                                   @Path("subId") String subId);
+                                                @Path("subId") String subId);
 
     @DELETE("projects/{projectName}/topics/{topicName}/subscriptions/{subId}")
     Call<DeleteSubscriptionResult> deleteSubscription(@Path("projectName") String projectName, @Path("topicName") String topicName,
@@ -154,6 +168,10 @@ public interface DataHubService {
     @POST("projects/{projectName}/topics/{topicName}/subscriptions")
     Call<ListSubscriptionResult> listSubscription(@Path("projectName") String projectName, @Path("topicName") String topicName,
                                                   @Body ListSubscriptionRequest request);
+
+    @POST("projects/{projectName}/topics/{topicName}/subscriptions")
+    Call<ListSubscriptionWithTokenResult> listSubscription(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                           @Body ListSubscriptionWithTokenRequest request);
 
     @PUT("projects/{projectName}/topics/{topicName}/subscriptions/{subId}")
     Call<UpdateSubscriptionResult> updateSubscription(@Path("projectName") String projectName, @Path("topicName") String topicName,
@@ -194,4 +212,111 @@ public interface DataHubService {
     @POST("projects/{projectName}/topics/{topicName}/subscriptions/{consumerGroup}")
     Call<LeaveGroupResult> leaveGroup(@Path("projectName") String projectName, @Path("topicName") String topicName,
                                       @Path("consumerGroup") String consumerGroup, @Body LeaveGroupRequest request);
+
+    @POST("projects/{projectName}/topics/{topicName}/alarms")
+    Call<CreateAlarmRuleResult> createAlarmRule(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                @Body CreateAlarmRuleRequest request);
+
+    @PUT("projects/{projectName}/topics/{topicName}/alarms/{alarmId}")
+    Call<UpdateAlarmRuleResult> updateAlarmRule(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                @Path("alarmId") String alarmId, @Body UpdateAlarmRuleRequest request);
+
+    @GET("projects/{projectName}/topics/{topicName}/alarms/{alarmId}")
+    Call<GetAlarmRuleResult> getAlarmRule(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                          @Path("alarmId") String alarmId);
+
+    @DELETE("projects/{projectName}/topics/{topicName}/alarms/{alarmId}")
+    Call<DeleteAlarmRuleResult> deleteAlarmRule(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                @Path("alarmId") String alarmId);
+
+    @POST("projects/{projectName}/topics/{topicName}/alarms")
+    Call<ListAlarmRuleResult> listAlarmRule(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                            @Body ListAlarmRuleRequest request);
+    @POST("projects/{projectName}/topics/{topicName}")
+    Call<ListMetaLogResult> listMetaLog(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                        @Body ListMetaLogRequest request);
+    @POST("projects/{projectName}/topics/{topicName}")
+    Call<ListTopicSchemaResult> listTopicSchema(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                @Body ListTopicSchemaRequest request);
+
+    @POST("projects/{projectName}/topics/{topicName}")
+    Call<GetTopicSchemaResult> getTopicSchema(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                @Body GetTopicSchemaRequest request);
+
+    @POST("projects/{projectName}/topics/{topicName}")
+    Call<RegisterTopicSchemaResult> registerTopicSchema(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                              @Body RegisterTopicSchemaRequest request);
+
+    @POST("projects/{projectName}/topics/{topicName}")
+    Call<DeleteTopicSchemaResult> deleteTopicSchema(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                    @Body DeleteTopicSchemaRequest request);
+
+    @GET("projects/{projectName}/groups")
+    Call<ListKafkaGroupResult> listKafkaGroup(@Path("projectName") String projectName);
+
+    @POST("projects/{projectName}/groups/{groupName}")
+    Call<CreateKafkaGroupResult> createKafkaGroup(@Path("projectName") String projectName,
+                                                  @Path("groupName") String groupName,
+                                                  @Body CreateKafkaGroupRequest request);
+
+    @PUT("projects/{projectName}/groups/{groupName}")
+    Call<UpdateKafkaGroupResult> updateKafkaGroup(@Path("projectName") String projectName,
+                                                  @Path("groupName") String groupName,
+                                                  @Body UpdateKafkaGroupRequest request);
+
+    @GET("projects/{projectName}/groups/{groupName}")
+    Call<GetKafkaGroupResult> getKafkaGroup(@Path("projectName") String projectName,
+                                            @Path("groupName") String groupName);
+
+    @DELETE("projects/{projectName}/groups/{groupName}")
+    Call<DeleteKafkaGroupResult> deleteKafkaGroup(@Path("projectName") String projectName,
+                                                  @Path("groupName") String groupName);
+
+    @POST("projects/{projectName}/groups/{groupName}")
+    Call<ListSubscriptionByKafkaGroupResult> listSubscriptionByKafkaGroup(@Path("projectName") String projectName,
+                                                                          @Path("groupName") String groupName,
+                                                                          @Body ListSubscriptionByKafkaGroupRequest request);
+
+    @POST("projects/{projectName}/groups/{groupName}")
+    Call<UpdateTopicsForKafkaGroupResult> updateTopicsForKafkaGroup(@Path("projectName") String projectName,
+                                                                    @Path("groupName") String groupName,
+                                                                    @Body UpdateTopicsForKafkaGroupRequest request);
+
+    @POST("projects/{projectName}/topics/{topicName}")
+    Call<GetTopicMetricResult> getTopicMetric(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                              @Body GetTopicMetricRequest request);
+
+    @POST("projects/{projectName}/topics/{topicName}")
+    Call<GetTokenResult> getWriteToken(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                       @Body GetTokenRequest request);
+
+    @POST("projects/{projectName}/topics/{topicName}/subscriptions/{subId}")
+    Call<GetTokenResult> getReadToken(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                      @Path("subId") String subId, @Body GetTokenRequest request);
+
+    @POST("projects/{projectName}/topics/{topicName}/shards/{shardId}")
+    Call<GetCursorDetailResult> getCursor(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                          @Path("shardId") String shardId,
+                                          @Body GetCursorRequest request, @HeaderMap Map<String, String> headers);
+
+    @POST("projects/{projectName}/topics/{topicName}/shards/{shardId}")
+    @Headers(DatahubConstant.X_DATAHUB_REQUEST_ACTION + ":sub")
+    Call<GetRecordsResultPB> getPBRecords(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                          @Path("shardId") String shardId, @Body GetRecordsRequestPB request, @HeaderMap Map<String, String> headers);
+
+    @POST("projects/{projectName}/topics/{topicName}/shards/{shardId}")
+    @Headers(DatahubConstant.X_DATAHUB_REQUEST_ACTION + ":sub")
+    Call<GetBatchRecordsResultPB> getBatchRecords(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                  @Path("shardId") String shardId, @Body GetBatchRecordsRequestPB request, @HeaderMap Map<String, String> headers);
+
+    @POST("projects/{projectName}/topics/{topicName}/shards/{shardId}")
+    @Headers(DatahubConstant.X_DATAHUB_REQUEST_ACTION + ":pub")
+    Call<PutRecordsByShardResult> putPbRecordsByShard(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                      @Path("shardId") String shardId, @Body PutRecordsRequestPB request, @HeaderMap Map<String, String> headers);
+
+    @POST("projects/{projectName}/topics/{topicName}/shards/{shardId}")
+    @Headers(DatahubConstant.X_DATAHUB_REQUEST_ACTION + ":pub")
+    Call<PutRecordsByShardResult> putBatchRecordsByShard(@Path("projectName") String projectName, @Path("topicName") String topicName,
+                                                         @Path("shardId") String shardId, @Body PutBatchRecordsRequestPB request, @HeaderMap Map<String, String> headers);
+
 }

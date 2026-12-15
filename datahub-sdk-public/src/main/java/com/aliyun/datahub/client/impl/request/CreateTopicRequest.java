@@ -1,5 +1,7 @@
 package com.aliyun.datahub.client.impl.request;
 
+import com.aliyun.datahub.client.model.CompressType;
+import com.aliyun.datahub.client.model.ExpandMode;
 import com.aliyun.datahub.client.model.RecordSchema;
 import com.aliyun.datahub.client.model.RecordType;
 import com.fasterxml.jackson.annotation.JsonProperty;
@@ -20,6 +22,18 @@ public class CreateTopicRequest extends BaseRequest {
 
     @JsonProperty("Comment")
     private String comment;
+
+    @JsonProperty("ExpandMode")
+    private ExpandMode expandMode;
+
+    @JsonProperty("ClusterAddress")
+    private String clusterAddress;
+
+    @JsonProperty("EnableSchemaRegistry")
+    private Boolean enableSchemaRegistry = null;
+
+    @JsonProperty("CompressType")
+    private CompressType compressType = null;
 
     public CreateTopicRequest() {
         setAction("create");
@@ -67,6 +81,42 @@ public class CreateTopicRequest extends BaseRequest {
 
     public CreateTopicRequest setComment(String comment) {
         this.comment = comment;
+        return this;
+    }
+
+    public ExpandMode getExpandMode() {
+        return expandMode;
+    }
+
+    public CreateTopicRequest setExpandMode(ExpandMode expandMode) {
+        this.expandMode = expandMode;
+        return this;
+    }
+
+    public String getClusterAddress() {
+        return clusterAddress;
+    }
+
+    public CreateTopicRequest setClusterAddress(String clusterAddress) {
+        this.clusterAddress = clusterAddress;
+        return this;
+    }
+
+    public Boolean getEnableSchemaRegistry() {
+        return enableSchemaRegistry;
+    }
+
+    public CreateTopicRequest setEnableSchemaRegistry(Boolean enableSchemaRegistry) {
+        this.enableSchemaRegistry = enableSchemaRegistry;
+        return this;
+    }
+
+    public CompressType getCompressType() {
+        return compressType;
+    }
+
+    public CreateTopicRequest setCompressType(CompressType compressType) {
+        this.compressType = compressType;
         return this;
     }
 }

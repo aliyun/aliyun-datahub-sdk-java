@@ -29,6 +29,13 @@ public class SinkOssConfig extends SinkConfig {
     private int timeRange;
 
     /**
+     * max size of oss single file
+     * <br>
+     * Unit: Byte
+     */
+    private long maxFileSize = -1;
+
+    /**
      * Authentication mode when visiting oss service
      */
     private AuthMode authMode;
@@ -81,6 +88,14 @@ public class SinkOssConfig extends SinkConfig {
 
     public void setTimeRange(int timeRange) {
         this.timeRange = timeRange;
+    }
+
+    public long getMaxFileSize() {
+        return maxFileSize;
+    }
+
+    public void setMaxFileSize(long maxFileSize) {
+        this.maxFileSize = maxFileSize;
     }
 
     public AuthMode getAuthMode() {

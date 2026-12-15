@@ -6,7 +6,10 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 import java.util.HashMap;
 import java.util.Map;
 
-public class RecordEntry {
+public class RecordEntry extends RecordRespMeta {
+    @JsonIgnore
+    private int attrSize;
+
     @JsonProperty("ShardId")
     private String shardId;
 
@@ -16,27 +19,28 @@ public class RecordEntry {
     @JsonProperty("HashKey")
     private String hashKey;
 
-    private long systemTime;
-
-    private long sequence = -1;
-
-    @JsonProperty("Cursor")
-    private String cursor;
-
-    @JsonProperty("NextCursor")
-    private String nextCursor;
-
     @JsonProperty("Attributes")
     private Map<String, String> attributes;
 
     @JsonProperty("Data")
     private RecordData recordData;
 
+    private RecordKey key;
+
     public void addAttribute(String key, String value) {
         if (attributes == null) {
             attributes = new HashMap<>();
         }
-        attributes.put(key, value);
+
+        boolean exist = attributes.containsKey(key);
+        String oldValue = attributes.put(key, value);
+        if (!exist) {
+            attrSize += key.length();
+            attrSize += (value == null ? 0 : value.length());
+        } else {
+            attrSize -= (oldValue == null ? 0 : oldValue.length());
+            attrSize += (value == null ? 0 : value.length());
+        }
     }
 
     public String getShardId() {
@@ -63,42 +67,6 @@ public class RecordEntry {
         this.hashKey = hashKey;
     }
 
-    @JsonIgnore
-    public long getSystemTime() {
-        return systemTime;
-    }
-
-    @JsonProperty("SystemTime")
-    public void setSystemTime(long systemTime) {
-        this.systemTime = systemTime;
-    }
-
-    @JsonIgnore
-    public long getSequence() {
-        return sequence;
-    }
-
-    @JsonProperty("Sequence")
-    public void setSequence(long sequence) {
-        this.sequence = sequence;
-    }
-
-    public String getCursor() {
-        return cursor;
-    }
-
-    public void setCursor(String cursor) {
-        this.cursor = cursor;
-    }
-
-    public String getNextCursor() {
-        return nextCursor;
-    }
-
-    public void setNextCursor(String nextCursor) {
-        this.nextCursor = nextCursor;
-    }
-
     public Map<String, String> getAttributes() {
         return attributes;
     }
@@ -113,5 +81,18 @@ public class RecordEntry {
 
     public void setRecordData(RecordData recordData) {
         this.recordData = recordData;
+    }
+
+    public RecordKey getKey() {
+        return key;
+    }
+
+    public void setKey(RecordKey key) {
+        this.key = key;
+    }
+
+    @JsonIgnore
+    public int getEstimateSize() {
+        return attrSize + recordData.getDataSize();
     }
 }

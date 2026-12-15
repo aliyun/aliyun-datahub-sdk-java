@@ -3,8 +3,12 @@ package com.aliyun.datahub.client.model;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 public class SubscriptionEntry extends BaseResult {
+    @JsonProperty("TopicName")
+    private String topicName;
     @JsonProperty("SubId")
     private String subId;
+    @JsonProperty("Creator")
+    private String creator;
     @JsonProperty("Comment")
     private String comment;
     @JsonProperty("Type")
@@ -15,6 +19,16 @@ public class SubscriptionEntry extends BaseResult {
     private long createTime;
     @JsonProperty("LastModifyTime")
     private long lastModifyTime;
+    @JsonProperty("RouterPriority")
+    private SubscriptionRouterPriority routerPriority;
+
+    public String getTopicName() {
+        return topicName;
+    }
+
+    public void setTopicName(String topicName) {
+        this.topicName = topicName;
+    }
 
     public String getSubId() {
         return subId;
@@ -22,6 +36,14 @@ public class SubscriptionEntry extends BaseResult {
 
     public void setSubId(String subId) {
         this.subId = subId;
+    }
+
+    public String getCreator() {
+        return creator;
+    }
+
+    public void setCreator(String creator) {
+        this.creator = creator;
     }
 
     public String getComment() {
@@ -62,5 +84,13 @@ public class SubscriptionEntry extends BaseResult {
 
     public void setLastModifyTime(long lastModifyTime) {
         this.lastModifyTime = lastModifyTime;
+    }
+
+    public SubscriptionRouterPriority getRouterPriority() {
+        return routerPriority;
+    }
+
+    public void setRouterPriority(SubscriptionRouterPriority routerPriority) {
+        this.routerPriority = routerPriority;
     }
 }

@@ -1,12 +1,14 @@
 package com.aliyun.datahub.client.model.protobuf;
 
-import com.aliyun.datahub.client.http.converter.BaseProtobufModel;
+import com.aliyun.datahub.client.model.BaseProtobufModel;
 import com.aliyun.datahub.client.model.PutErrorEntry;
 import com.aliyun.datahub.client.model.PutRecordsResult;
 import com.google.protobuf.Message;
 
 import java.util.ArrayList;
 import java.util.List;
+
+import static com.aliyun.datahub.client.http.common.Constants.CONTENT_PROTOBUF;
 
 public class PutRecordsResultPB extends PutRecordsResult implements BaseProtobufModel {
     private DatahubProtos.PutRecordsResponse proto;
@@ -41,5 +43,10 @@ public class PutRecordsResultPB extends PutRecordsResult implements BaseProtobuf
 
     public static Message.Builder newBuilder() {
         return DatahubProtos.PutRecordsResponse.newBuilder();
+    }
+
+    @Override
+    public String getContentType() {
+        return CONTENT_PROTOBUF;
     }
 }

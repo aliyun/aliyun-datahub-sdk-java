@@ -6,13 +6,13 @@ import java.util.Map;
 
 public class GetSubscriptionOffsetResult extends BaseResult {
     @JsonProperty("Offsets")
-    private Map<String, SubscriptionOffset> offsets;
+    private Map<String, SubscriptionOffsetOption> offsets;
 
-    public Map<String, SubscriptionOffset> getOffsets() {
+    public Map<String, SubscriptionOffsetOption> getOffsets() {
         return offsets;
     }
 
-    public void setOffsets(Map<String, SubscriptionOffset> offsets) {
+    public void setOffsets(Map<String, SubscriptionOffsetOption> offsets) {
         this.offsets = offsets;
     }
 }

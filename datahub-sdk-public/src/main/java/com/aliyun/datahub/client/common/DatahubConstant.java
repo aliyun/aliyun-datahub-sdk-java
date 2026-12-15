@@ -1,15 +1,21 @@
 package com.aliyun.datahub.client.common;
 
 public abstract class DatahubConstant {
+    public static final int DEFAULT_CLIENT_ERROR_STATUS = 5001;
+
     public static final String X_DATAHUB_CLIENT_VERSION = "x-datahub-client-version";
     public static final String X_DATAHUB_SECURITY_TOKEN = "x-datahub-security-token";
     public static final String X_DATAHUB_SOURCE_IP = "x-datahub-source-ip";
     public static final String X_DATAHUB_REQUEST_ID = "x-datahub-request-id";
+    public static final String X_CLIENT_TRACE_ID = "x-client-trace-id";
     public static final String X_DATAHUB_REQUEST_ACTION = "x-datahub-request-action";
     public static final String X_DATAHUB_CONTENT_RAW_SIZE = "x-datahub-content-raw-size";
+    public static final String X_DATAHUB_SUB_ID = "x-datahub-sub-id";
+    public static final String X_DATAHUB_ACCESS_TOKEN = "x-datahub-access-token";
+    public static final String X_DATAHUB_SERVER_TRACE = "x-datahub-server-trace";
     public static final String PROP_INTER_HTTP_REQUEST = "prop.inter.HttpRequest";
 
-    public static final String DATAHUB_CLIENT_VERSION_1 = "1.1";
+    public static final String DATAHUB_CLIENT_VERSION_1 = "1.2";
     public static final String X_DATAHUB_PREFIX = "x-datahub-";
     public static final String DATAHUB_DATETIME_FORMAT = "EEE, dd MMM yyyy HH:mm:ss z";
 

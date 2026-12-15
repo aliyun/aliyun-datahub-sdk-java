@@ -8,6 +8,7 @@ import com.fasterxml.jackson.databind.annotation.JsonSerialize;
 public class GetCursorRequest extends BaseRequest {
     private CursorType type;
     private long parameter = -1;
+    private boolean detail = false;
 
     public GetCursorRequest() {
         setAction("cursor");
@@ -28,6 +29,16 @@ public class GetCursorRequest extends BaseRequest {
 
     public GetCursorRequest setParameter(long parameter) {
         this.parameter = parameter;
+        return this;
+    }
+
+    // internal usage
+    public boolean isDetail() {
+        return detail;
+    }
+
+    public GetCursorRequest setDetail(boolean detail) {
+        this.detail = detail;
         return this;
     }
 }

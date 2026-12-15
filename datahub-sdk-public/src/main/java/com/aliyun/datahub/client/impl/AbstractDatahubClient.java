@@ -2,21 +2,24 @@ package com.aliyun.datahub.client.impl;
 
 import com.aliyun.datahub.client.DatahubClient;
 import com.aliyun.datahub.client.auth.Account;
+import com.aliyun.datahub.client.common.DatahubConfig;
 import com.aliyun.datahub.client.common.DatahubConstant;
+import com.aliyun.datahub.client.common.ErrorCode;
 import com.aliyun.datahub.client.exception.*;
 import com.aliyun.datahub.client.http.HttpClient;
 import com.aliyun.datahub.client.http.HttpConfig;
-import com.aliyun.datahub.client.http.interceptor.InterceptorWrapper;
-import com.aliyun.datahub.client.impl.interceptor.DatahubAuthInterceptor;
-import com.aliyun.datahub.client.impl.interceptor.DatahubResponseInterceptor;
+import com.aliyun.datahub.client.impl.schemaregistry.DefaultSchemaRegistryFactory;
+import com.aliyun.datahub.client.impl.schemaregistry.SchemaRegistryClient;
+import com.aliyun.datahub.client.impl.schemaregistry.SchemaRegistryFactory;
 import com.aliyun.datahub.client.metircs.ClientMetrics;
 import com.aliyun.datahub.client.model.BaseResult;
-import com.codahale.metrics.Meter;
-import com.codahale.metrics.Timer;
+import com.aliyun.datahub.client.model.CompressType;
+import com.aliyun.datahub.client.util.ClientUtils;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import retrofit2.Call;
 import retrofit2.Response;
+import retrofit2.Retrofit;
 
 import java.io.IOException;
 
@@ -30,47 +33,66 @@ public abstract class AbstractDatahubClient implements DatahubClient {
     protected static final String MAX_SHARD_ID = String.valueOf(0xffffffffL); // "4294967295"
     protected static final int MAX_WAITING_TIME_IN_MS = 30000;
 
-    // metrics
-    protected Meter PUT_QPS_METER = ClientMetrics.getMeter(ClientMetrics.MetricType.PUT_QPS);
-    protected Meter PUT_RPS_METER = ClientMetrics.getMeter(ClientMetrics.MetricType.PUT_RPS);
-    protected Timer PUT_LATENCY_TIMER = ClientMetrics.getTimer(ClientMetrics.MetricType.PUT_LATENCY);
+    protected static final ClientMetrics.MetricProxy METRIC_PROXY = ClientMetrics.getMetricProxy();
 
-    protected Meter GET_QPS_METER = ClientMetrics.getMeter(ClientMetrics.MetricType.GET_QPS);
-    protected Meter GET_RPS_METER = ClientMetrics.getMeter(ClientMetrics.MetricType.GET_RPS);
-    protected Timer GET_LATENCY_TIMER = ClientMetrics.getTimer(ClientMetrics.MetricType.GET_LATENCY);
+    private final String endpoint;
+    protected HttpConfig httpConfig;
+    private final Retrofit retrofit;
+    private SchemaRegistryClient schemaRegistry;
 
-    private String endpoint;
-    private Account account;
-    private HttpConfig httpConfig;
-    private InterceptorWrapper interceptorWrapper;
-
-    public AbstractDatahubClient(String endpoint, Account account, HttpConfig httpConfig, String userAgent) {
+    public AbstractDatahubClient(String endpoint, Account account, DatahubConfig datahubConfig, HttpConfig httpConfig,
+                                 String userAgent, SchemaRegistryFactory schemaRegistryFactory) {
         this.endpoint = endpoint;
-        this.account = account;
         this.httpConfig = httpConfig;
-        this.interceptorWrapper = new InterceptorWrapper()
-                .setAuth(new DatahubAuthInterceptor(account, userAgent))
-                .setResponse(new DatahubResponseInterceptor());
+        this.retrofit = HttpClient.createClient(
+                endpoint,
+                newHttpConfig(datahubConfig.getProtocol() == DatahubConfig.Protocol.BATCH),
+                userAgent,
+                account);
+        if (schemaRegistryFactory == null) {
+            schemaRegistryFactory = new DefaultSchemaRegistryFactory();
+        }
+        this.schemaRegistry = schemaRegistryFactory.getSchemaRegistry(endpoint, account.getPrimaryKey(),
+                SchemaRegistryFactory.SCHEMA_UPDATE_INTERVAL_MS, this);
+    }
+
+    private HttpConfig newHttpConfig(boolean enableBatch) {
+        if (!enableBatch) {
+            return this.httpConfig;
+        }
+
+        HttpConfig newConfig = this.httpConfig.deepCopy();
+        // if enable batch, not enable http compress
+        newConfig.setCompressType(CompressType.NONE);
+        return newConfig;
+    }
+
+    public SchemaRegistryClient getSchemaRegistry() {
+        return this.schemaRegistry;
+    }
+
+    public void setSchemaRegistry(SchemaRegistryClient schemaRegistry) {
+        this.schemaRegistry = schemaRegistry;
+    }
+
+    protected <T> T getService(Class<T> cls) {
+        return this.retrofit.create(cls);
     }
 
     protected DataHubService getService() {
         return getService(DataHubService.class);
     }
 
-    protected DataHubService getService(Class<? extends DataHubService> cls) {
-        return HttpClient.createClient(endpoint, httpConfig, interceptorWrapper).create(cls);
-    }
-
     final protected <T> T callWrapper(Call<T> call) {
         try {
             return retryExecute(call);
         } catch (DatahubClientException ex) {
-            LOGGER.warn("Request fail. error: {}", ex.toString());
+            LOGGER.debug("Request fail. error:", ex);
             checkAndThrow(ex);
         } catch (Exception ex) {
-            LOGGER.warn("Request fail. error: {}", ex.getMessage());
+            LOGGER.warn("Request fail. error:", ex);
             throw new DatahubClientException(ex.getMessage() == null ?
-                    getExceptionStack(ex) : ex.getMessage());
+                    getExceptionStack(ex) : ex.getMessage(), ex);
         }
 
         // should never go here
@@ -79,36 +101,50 @@ public abstract class AbstractDatahubClient implements DatahubClient {
 
     final private <T> T retryExecute(Call<T> call) {
         int count = 1;
+        int httpStatus = DatahubConstant.DEFAULT_CLIENT_ERROR_STATUS;
+        String requestId = null;
         while (true) {
             try {
                 Response<T> response = call.execute();
+                httpStatus = response.code();
+                requestId = response.headers().get(DatahubConstant.X_DATAHUB_REQUEST_ID);
                 if (response.body() instanceof BaseResult) {
-                    String requestId = response.raw().header(DatahubConstant.X_DATAHUB_REQUEST_ID);
                     ((BaseResult) response.body()).setRequestId(requestId);
                 }
                 return response.body();
             } catch (DatahubClientException ex) {
-                if (count >= httpConfig.getMaxRetryCount()) {
+                if (count >= httpConfig.getMaxRetryCount() || !ErrorCode.canRetry(ex.getErrorCode())) {
+                    ex.setHttpStatus(httpStatus);
                     throw ex;
                 }
-                ++count;
-                call = call.clone();
             } catch (IOException ex) {
-                throw new DatahubClientException(ex.getMessage());
+                // try cancel before clone
+                call.cancel();
+                if (count >= httpConfig.getMaxRetryCount()) {
+                    LOGGER.warn("Request fail. endpoint: {}", endpoint, ex);
+                    throw new DatahubClientException(httpStatus, requestId,
+                            null, ex.getMessage() + ", endpoint: " + endpoint, ex);
+                }
             }
+
+            ClientUtils.silentSleep(httpConfig.getRetryIntervalMs());
+            ++count;
+            call = call.clone();
         }
     }
+
 
     private void checkAndThrow(DatahubClientException ex) {
         String errCode = ex.getErrorCode();
         if (INVALID_PARAMETER.equalsIgnoreCase(errCode) ||
-                INVALID_CURSOR.equalsIgnoreCase(errCode)) {
+                INVALID_CURSOR.equalsIgnoreCase(errCode))  {
             throw new InvalidParameterException(ex);
+        } else if (NO_SUCH_SHARD.equalsIgnoreCase(errCode)) {
+            throw new ShardNotFoundException(ex);
         } else if (RESOURCE_NOT_FOUND.equalsIgnoreCase(errCode) ||
                 NO_SUCH_PROJECT.equalsIgnoreCase(errCode) ||
                 NO_SUCH_TOPIC.equalsIgnoreCase(errCode) ||
                 NO_SUCH_CONNECTOR.equalsIgnoreCase(errCode) ||
-                NO_SUCH_SHARD.equalsIgnoreCase(errCode) ||
                 NO_SUCH_SUBSCRIPTION.equalsIgnoreCase(errCode) ||
                 NO_SUCH_CONSUMER.equalsIgnoreCase(errCode) ||
                 NO_SUCH_METER_INFO.equalsIgnoreCase(errCode)) {
@@ -116,15 +152,17 @@ public abstract class AbstractDatahubClient implements DatahubClient {
         } else if (RESOURCE_ALREADY_EXIST.equalsIgnoreCase(errCode) ||
                 PROJECT_ALREADY_EXIST.equalsIgnoreCase(errCode) ||
                 TOPIC_ALREADY_EXIST.equalsIgnoreCase(errCode) ||
-                CONNECTOR_ALREADY_EXIST.equalsIgnoreCase(errCode)) {
+                CONNECTOR_ALREADY_EXIST.equalsIgnoreCase(errCode) ||
+                SUBSCRIPTION_ALREADY_EXIST.equalsIgnoreCase(errCode)) {
             throw new ResourceAlreadyExistException(ex);
         } else if (SEEK_OUT_OF_RANGE.equalsIgnoreCase(errCode)) {
             throw new SeekOutOfRangeException(ex);
         } else if (UN_AUTHORIZED.equalsIgnoreCase(errCode)) {
             throw new AuthorizationFailureException(ex);
-        } else if (NO_PERMISSION.equalsIgnoreCase(errCode) ||
-                OPERATOR_DENIED.equalsIgnoreCase(errCode)) {
+        } else if (NO_PERMISSION.equalsIgnoreCase(errCode)) {
             throw new NoPermissionException(ex);
+        } else if (OPERATOR_DENIED.equalsIgnoreCase(errCode)) {
+            throw new OperationDeniedException(ex);
         } else if (INVALID_SHARD_OPERATION.equalsIgnoreCase(errCode)) {
             throw new ShardSealedException(ex);
         } else if (LIMIT_EXCEED.equalsIgnoreCase(errCode)) {
@@ -140,8 +178,14 @@ public abstract class AbstractDatahubClient implements DatahubClient {
             throw new MalformedRecordException(ex);
         } else if (CONSUMER_GROUP_IN_PROCESS.equalsIgnoreCase(errCode)) {
             throw new ServiceInProcessException(ex);
+        } else if (EXPIRED_ACCESS_TOKEN.equalsIgnoreCase(errCode)) {
+            throw new ExpiredAccessTokenException(ex);
+        } else if(TOPIC_OFFLINE.equalsIgnoreCase(errCode)) {
+            throw new ResourceOfflineException(ex);
+        } else if (REQUEST_ENTITY_TOO_LARGE.equalsIgnoreCase(errCode)) {
+            throw new RequestEntityTooLargeException(ex);
         } else {
-            throw new DatahubClientException(ex);
+            throw ex;
         }
     }
 
@@ -158,9 +202,5 @@ public abstract class AbstractDatahubClient implements DatahubClient {
                 .append("Line:").append(element.getLineNumber()).append("|")
                 .append("Method:").append(element.getMethodName());
         return sb.toString();
-    }
-
-    public void innerSetInterceptor(InterceptorWrapper interceptor) {
-        this.interceptorWrapper = interceptor;
     }
 }

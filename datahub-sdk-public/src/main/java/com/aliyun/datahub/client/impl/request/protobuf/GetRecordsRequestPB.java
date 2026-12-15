@@ -1,11 +1,12 @@
 package com.aliyun.datahub.client.impl.request.protobuf;
 
-import com.aliyun.datahub.client.http.converter.BaseProtobufModel;
-import com.aliyun.datahub.client.model.BaseResult;
+import com.aliyun.datahub.client.model.BaseProtobufModel;
 import com.aliyun.datahub.client.model.protobuf.DatahubProtos;
 import com.google.protobuf.Message;
 
-public class GetRecordsRequestPB extends BaseResult implements BaseProtobufModel {
+import static com.aliyun.datahub.client.http.common.Constants.CONTENT_PROTOBUF;
+
+public class GetRecordsRequestPB implements BaseProtobufModel {
     private DatahubProtos.GetRecordsRequest.Builder builder = DatahubProtos.GetRecordsRequest.newBuilder();
 
     public GetRecordsRequestPB setCursor(String cursor) {
@@ -18,6 +19,11 @@ public class GetRecordsRequestPB extends BaseResult implements BaseProtobufModel
         return this;
     }
 
+    public GetRecordsRequestPB setFilter(String filter) {
+        builder.setFilter(filter);
+        return this;
+    }
+
     @Override
     public Message getMessage() {
         return builder.build();
@@ -25,5 +31,10 @@ public class GetRecordsRequestPB extends BaseResult implements BaseProtobufModel
 
     @Override
     public void setMessage(Message message) {
+    }
+
+    @Override
+    public String getContentType() {
+        return CONTENT_PROTOBUF;
     }
 }
